@@ -1,0 +1,3800 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f4ef" />
+    <meta
+      name="description"
+      content="Kuis kotoba bahasa Jepang dua arah dengan daftar hafalan."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+    <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bahaya Laten" />
+    <title>Bahaya Laten</title>
+    <script>
+      /* Pasang tema sebelum halaman digambar agar tidak berkedip */
+      (function () {
+        let t = null;
+        try {
+          t = localStorage.getItem("bahayalaten.tema");
+        } catch (e) {}
+        if (t !== "dark" && t !== "light")
+          t =
+            window.matchMedia &&
+            matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+    <style>
+      :root {
+        --bg: #f6f4ef;
+        --surface: #ffffff;
+        --surface2: #efece5;
+        --ink: #1c1c20;
+        --muted: #7b776e;
+        --line: #e7e3da;
+        --accent: #2c3e7a;
+        --accent-soft: #e8ebf5;
+        --good: #1d7a4c;
+        --good-soft: #e2f1e8;
+        --bad: #b53a3a;
+        --bad-soft: #f8e5e2;
+        --warn: #8a6414;
+        --warn-soft: #f6eed8;
+        --card: #ffffff;
+        --cardback: #eef1fa;
+        --shadow: 0 1px 2px #0000000d, 0 16px 36px -20px #1c1c2033;
+        --ease: cubic-bezier(0.22, 1, 0.36, 1);
+        --jp: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Noto Serif CJK JP", serif;
+      }
+      html[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #101115;
+        --surface: #181a20;
+        --surface2: #22242c;
+        --ink: #ededf0;
+        --muted: #8e8f99;
+        --line: #2a2c35;
+        --accent: #9fb2ee;
+        --accent-soft: #212844;
+        --good: #6fd6a0;
+        --good-soft: #14281d;
+        --bad: #ff9292;
+        --bad-soft: #2c1a1b;
+        --warn: #e6c36a;
+        --warn-soft: #2a2412;
+        --card: #1c1f28;
+        --cardback: #1a2038;
+        --shadow: 0 1px 2px #0006, 0 16px 36px -20px #000a;
+      }
+      html {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+        min-height: 100vh;
+      }
+      .hide {
+        display: none !important;
+      }
+      .wrap {
+        max-width: 650px;
+        margin: auto;
+      }
+      /* Header */
+      header {
+        padding: 22px 16px 18px;
+      }
+      .brandrow {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+      }
+      header .brand {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+      }
+      .logo {
+        width: 36px;
+        height: 36px;
+        border-radius: 11px;
+        background: #fff;
+        border: 1px solid var(--line);
+        object-fit: cover;
+      }
+      .titlerow {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .titletxt {
+        min-width: 0;
+      }
+      .catbtn {
+        flex: none;
+        margin-bottom: 2px;
+        white-space: nowrap;
+        background: var(--surface);
+        border: 1px solid var(--line);
+      }
+      header .categorybox {
+        margin: 16px 0 0;
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+      header .catoption {
+        background: var(--bg);
+      }
+      header .categorybox.collapsed .cathead {
+        display: none;
+      }
+      header .categorybox.collapsed {
+        margin-top: 0;
+        border-color: transparent;
+        padding-top: 0;
+        padding-bottom: 0;
+        box-shadow: none;
+        background: transparent;
+      }
+      header h1 {
+        font-size: 30px;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+        margin: 22px 0 6px;
+        font-weight: 750;
+      }
+      header p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .themebtn {
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border-radius: 50%;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1;
+      }
+      /* Tab */
+      .tabs {
+        display: flex;
+        gap: 2px;
+        margin-top: 20px;
+        padding: 4px;
+        background: var(--surface2);
+        border-radius: 16px;
+        position: relative;
+      }
+      .tabpill {
+        position: absolute;
+        left: 0;
+        top: 4px;
+        bottom: 4px;
+        width: 0;
+        border-radius: 12px;
+        background: var(--surface);
+        box-shadow: 0 1px 3px #00000018;
+        pointer-events: none;
+        transition:
+          transform 0.5s var(--ease),
+          width 0.5s var(--ease);
+      }
+      .tab {
+        flex: 1;
+        min-height: 40px;
+        background: transparent;
+        color: var(--muted);
+        border: 0;
+        padding: 9px 6px;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: 650;
+        position: relative;
+        z-index: 1;
+        white-space: nowrap;
+        transition: color 0.3s ease;
+      }
+      .tab.active {
+        color: var(--ink);
+      }
+      .badge {
+        display: inline-block;
+        min-width: 18px;
+        margin-left: 5px;
+        padding: 1px 6px;
+        border-radius: 99px;
+        background: var(--bad);
+        color: #fff;
+        font-size: 10.5px;
+        font-weight: 700;
+      }
+      main {
+        max-width: 650px;
+        margin: 0 auto 40px;
+        padding: 0 16px;
+      }
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 22px;
+        box-shadow: var(--shadow);
+      }
+      /* Umum */
+      button {
+        border: 0;
+        border-radius: 14px;
+        padding: 13px 18px;
+        font: inherit;
+        font-size: 15px;
+        font-weight: 650;
+        cursor: pointer;
+        color: var(--ink);
+        transition:
+          transform 0.15s ease,
+          background-color 0.2s ease,
+          opacity 0.2s ease;
+      }
+      button:active:not(:disabled) {
+        transform: scale(0.98);
+      }
+      button:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+      }
+      button:focus-visible,
+      .filebtn:focus-within {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .primary {
+        background: var(--ink);
+        color: var(--bg);
+        flex: 1;
+      }
+      .secondary {
+        background: var(--surface2);
+        color: var(--ink);
+      }
+      .small {
+        padding: 9px 14px;
+        font-size: 13px;
+        min-height: 40px;
+      }
+      .wide {
+        width: 100%;
+        margin-top: 10px;
+      }
+      .dangerbtn,
+      .del {
+        background: var(--bad-soft);
+        color: var(--bad);
+      }
+      .del {
+        min-width: 78px;
+        min-height: 42px;
+        padding: 9px 12px;
+        font-size: 13px;
+      }
+      .dangerbtn.confirm,
+      .del.confirm {
+        background: var(--bad);
+        color: #fff;
+      }
+      input {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 15px 16px;
+        font: inherit;
+        font-size: 17px;
+        outline: none;
+        background: var(--surface2);
+        color: var(--ink);
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s,
+          background-color 0.2s;
+      }
+      input:focus {
+        background: var(--surface);
+        border-color: var(--accent);
+        box-shadow: 0 0 0 4px var(--accent-soft);
+      }
+      input[type="file"] {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        padding: 0;
+        border: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 12px;
+      }
+      .topline {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .progress {
+        height: 4px;
+        background: var(--surface2);
+        border-radius: 99px;
+        overflow: hidden;
+        margin: 12px 0 18px;
+      }
+      .bar {
+        height: 100%;
+        width: 0;
+        background: var(--ink);
+        border-radius: 99px;
+        transition: width 0.35s var(--ease);
+      }
+      .tag {
+        display: inline-block;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 11px;
+        font-weight: 750;
+        padding: 6px 11px;
+        border-radius: 99px;
+        letter-spacing: 0.06em;
+      }
+      .sect {
+        font-size: 18px;
+        letter-spacing: -0.01em;
+        margin: 0 0 6px;
+      }
+      .note {
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.6;
+        margin: 0 0 12px;
+      }
+      .divider {
+        height: 1px;
+        background: var(--line);
+        margin: 24px 0 18px;
+      }
+      /* Kategori */
+      .categorybox {
+        margin: 14px 0 18px;
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: var(--bg);
+      }
+      .cathead {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+      }
+      .cathead .small {
+        padding: 8px 11px;
+        font-size: 12px;
+        min-height: 36px;
+        white-space: nowrap;
+        background: var(--surface);
+        border: 1px solid var(--line);
+      }
+      .category-content {
+        overflow: hidden;
+        max-height: 700px;
+        opacity: 1;
+        transition:
+          max-height 0.4s var(--ease),
+          opacity 0.25s ease,
+          margin 0.4s var(--ease);
+      }
+      .categorybox.collapsed .category-content {
+        max-height: 0;
+        opacity: 0;
+        margin: 0;
+      }
+      .catgrid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .catoption {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 11px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--surface);
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        transition:
+          border-color 0.2s,
+          background-color 0.2s;
+      }
+      .catoption:has(input:checked) {
+        border-color: var(--ink);
+        background: var(--accent-soft);
+      }
+      .catoption input {
+        width: 16px;
+        height: 16px;
+        margin: 0;
+        padding: 0;
+        accent-color: var(--ink);
+        box-shadow: none;
+      }
+      .catfoot {
+        font-size: 12px;
+        color: var(--muted);
+        margin-top: 10px;
+      }
+      .qrow {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 12px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .seg {
+        display: flex;
+        gap: 6px;
+      }
+      .segbtn {
+        padding: 8px 13px;
+        min-height: 38px;
+        font-size: 13px;
+        background: var(--surface);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+      }
+      .segbtn.active {
+        background: var(--ink);
+        color: var(--bg);
+        border-color: var(--ink);
+      }
+      @media (max-width: 360px) {
+        .catgrid {
+          grid-template-columns: 1fr;
+        }
+      }
+      /* Soal */
+      .dirrow {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+      }
+      .speakbtn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--surface2);
+        color: var(--ink);
+      }
+      .speakbtn svg {
+        width: 19px;
+        height: 19px;
+      }
+      .speakbtn:disabled {
+        opacity: 0.3;
+      }
+      .speakbtn.on {
+        background: var(--ink);
+        color: var(--bg);
+      }
+      .iconbtn {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        margin: 0;
+        width: 40px;
+        height: 40px;
+        min-height: 0;
+        padding: 0;
+        border-radius: 50%;
+      }
+      .iconbtn:active:not(:disabled) {
+        transform: translateY(-50%) scale(0.94);
+      }
+      .prompt {
+        margin: 14px 0 20px;
+        min-height: 170px;
+        display: flex;
+        align-items: center;
+        position: relative;
+      }
+      .prompt-track {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 0fr;
+        align-items: center;
+        container-type: inline-size;
+        transition: grid-template-columns 0.6s var(--ease);
+      }
+      .prompt.answered .prompt-track {
+        grid-template-columns: 1fr 1fr;
+      }
+      .question-side {
+        min-width: 0;
+        text-align: center;
+        padding: 0 4px;
+      }
+      .prompt .hint {
+        font-size: 13px;
+        color: var(--muted);
+        margin-bottom: 14px;
+        max-height: 40px;
+        overflow: hidden;
+        transition:
+          opacity 0.25s ease,
+          max-height 0.5s var(--ease),
+          margin 0.5s var(--ease);
+      }
+      .prompt.answered .hint {
+        opacity: 0;
+        max-height: 0;
+        margin-bottom: 0;
+      }
+      .prompt .word {
+        font-size: clamp(28px, 8vw, 46px);
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+        transition: font-size 0.6s var(--ease);
+      }
+      .prompt.answered .word {
+        font-size: clamp(19px, 5vw, 29px);
+      }
+      .prompt .word.jp,
+      .fword.jp,
+      .vjp {
+        font-family: var(--jp);
+      }
+      .answer-side {
+        min-width: 0;
+        overflow: hidden;
+        border-radius: 0 16px 16px 0;
+        background: transparent;
+        transition: background-color 0.5s ease 0.1s;
+      }
+      .answer-inner {
+        width: 150px;
+        width: 50cqw;
+        padding: 14px 10px;
+        text-align: center;
+        border-left: 3px solid transparent;
+        opacity: 0;
+        transform: translateX(-18px);
+        transition:
+          opacity 0.35s ease 0.15s,
+          transform 0.6s var(--ease) 0.08s,
+          border-color 0.4s ease 0.1s;
+      }
+      .prompt.answered .answer-inner {
+        opacity: 1;
+        transform: none;
+      }
+      .answer-label {
+        display: none;
+      }
+      .answer-value {
+        font-size: clamp(19px, 5vw, 28px);
+        font-weight: 750;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+        color: var(--good);
+      }
+      .answer-romaji {
+        font-size: 12px;
+        color: var(--muted);
+        margin-top: 6px;
+        overflow-wrap: anywhere;
+      }
+      .prompt.correct .answer-side {
+        background: var(--good-soft);
+      }
+      .prompt.correct .answer-inner {
+        border-left-color: var(--good);
+      }
+      .prompt.wrong .answer-side {
+        background: var(--bad-soft);
+      }
+      .prompt.wrong .answer-inner {
+        border-left-color: var(--bad);
+      }
+      .prompt.wrong .answer-value {
+        color: var(--bad);
+      }
+      @keyframes popOk {
+        0% {
+          transform: scale(0.88);
+          opacity: 0;
+        }
+        55% {
+          transform: scale(1.06);
+          opacity: 1;
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+      @keyframes nudgeBad {
+        0%,
+        100% {
+          transform: translateX(0);
+        }
+        20% {
+          transform: translateX(-6px);
+        }
+        40% {
+          transform: translateX(5px);
+        }
+        60% {
+          transform: translateX(-3px);
+        }
+        80% {
+          transform: translateX(2px);
+        }
+      }
+      @keyframes qIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .prompt.enter .question-side {
+        animation: qIn 0.4s var(--ease);
+      }
+      .prompt.correct .answer-value {
+        animation: popOk 0.6s var(--ease) 0.25s both;
+      }
+      .prompt.wrong .question-side {
+        animation: nudgeBad 0.5s ease 0.05s;
+      }
+      .prompt.noanim .prompt-track,
+      .prompt.noanim .prompt-track * {
+        transition: none !important;
+      }
+      .feedback {
+        margin-top: 14px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        font-size: 14px;
+        display: none;
+        line-height: 1.5;
+      }
+      .feedback.good {
+        display: block;
+        background: var(--good-soft);
+        color: var(--good);
+      }
+      .feedback.bad {
+        display: block;
+        background: var(--bad-soft);
+        color: var(--bad);
+      }
+      .smallrow {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .result {
+        text-align: center;
+      }
+      .result h2 {
+        font-size: 26px;
+        letter-spacing: -0.02em;
+        margin: 10px 0 4px;
+      }
+      .score {
+        font-size: 56px;
+        font-weight: 750;
+        letter-spacing: -0.03em;
+        margin: 10px 0;
+      }
+      .result p {
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      /* Animasi */
+      @keyframes panelIn {
+        from {
+          opacity: 0;
+          transform: translateX(var(--dx, 0px)) translateY(12px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @keyframes riseIn {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .panel.enter {
+        animation: panelIn 0.5s var(--ease) both;
+      }
+      .panel.enter .stat {
+        animation: riseIn 0.5s var(--ease) both;
+      }
+      .panel.enter .stat:nth-child(1) {
+        animation-delay: 0.08s;
+      }
+      .panel.enter .stat:nth-child(2) {
+        animation-delay: 0.14s;
+      }
+      .panel.enter .stat:nth-child(3) {
+        animation-delay: 0.2s;
+      }
+      .rise .vitem,
+      .rise .empty {
+        animation: riseIn 0.45s var(--ease) both;
+        animation-delay: calc(var(--i, 0) * 35ms + 120ms);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-delay: 0s !important;
+          transition-duration: 0.01ms !important;
+          transition-delay: 0s !important;
+        }
+      }
+      /* Import & cadangan */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-bottom: 22px;
+      }
+      .stat {
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 14px 6px;
+        text-align: center;
+      }
+      .stat b {
+        display: block;
+        font-size: 26px;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+      }
+      .stat span {
+        font-size: 10.5px;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        font-weight: 700;
+      }
+      .filebtn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 52px;
+        border: 1.5px dashed var(--line);
+        border-radius: 14px;
+        background: var(--bg);
+        color: var(--ink);
+        font-weight: 650;
+        font-size: 15px;
+        cursor: pointer;
+        text-align: center;
+        padding: 12px;
+        transition: background-color 0.2s;
+      }
+      .filebtn:active {
+        background: var(--surface2);
+      }
+      details.format {
+        margin-top: 10px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      details.format summary {
+        cursor: pointer;
+        font-weight: 650;
+        color: var(--accent);
+        padding: 8px 0;
+      }
+      pre {
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px;
+        font-size: 12px;
+        overflow: auto;
+        margin: 6px 0 10px;
+        color: var(--ink);
+        line-height: 1.5;
+      }
+      .report {
+        margin-top: 14px;
+        padding: 14px 16px;
+        border-radius: 14px;
+        font-size: 14px;
+        line-height: 1.5;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        overflow-wrap: anywhere;
+      }
+      .report.good {
+        background: var(--good-soft);
+        border-color: transparent;
+        color: var(--good);
+      }
+      .report.bad {
+        background: var(--bad-soft);
+        border-color: transparent;
+        color: var(--bad);
+      }
+      .report.warn {
+        background: var(--warn-soft);
+        border-color: transparent;
+        color: var(--warn);
+      }
+      .report ul {
+        margin: 6px 0 0;
+        padding-left: 18px;
+        font-size: 13px;
+      }
+      .report li {
+        margin: 2px 0;
+      }
+      .report .primary {
+        width: 100%;
+        margin-top: 12px;
+      }
+      .warnbox {
+        margin-bottom: 16px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        background: var(--warn-soft);
+        color: var(--warn);
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      .listhead {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+      .listhead .sect {
+        margin: 0;
+      }
+      .row2 {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-top: 6px;
+      }
+      .row2 button {
+        flex: 1;
+        min-width: 140px;
+      }
+      .vitem {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .vitem:last-child {
+        border-bottom: 0;
+      }
+      .vtxt {
+        flex: 1;
+        min-width: 0;
+      }
+      .vjp {
+        font-size: 19px;
+        font-weight: 700;
+        overflow-wrap: anywhere;
+      }
+      .vid {
+        font-size: 13px;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+      .vjp .vid {
+        font-family: system-ui, sans-serif;
+        font-weight: 500;
+      }
+      .miss {
+        display: inline-block;
+        margin-left: 6px;
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--bad);
+      }
+      .empty {
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+        padding: 24px 6px;
+        line-height: 1.7;
+        white-space: pre-line;
+      }
+      #more {
+        width: 100%;
+        margin-top: 12px;
+      }
+      #search {
+        margin-bottom: 6px;
+      }
+      .review {
+        text-align: left;
+        margin: 18px 0;
+      }
+      .tools {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 12px 0 6px;
+      }
+      .tools .primary {
+        flex: 0 1 auto;
+      }
+      .masked .secret {
+        filter: blur(6px);
+        user-select: none;
+        cursor: pointer;
+      }
+      .masked .vitem.open .secret {
+        filter: none;
+        user-select: auto;
+      }
+      .masked .vitem {
+        cursor: pointer;
+      }
+      .toast {
+        position: fixed;
+        left: 50%;
+        bottom: 22px;
+        transform: translate(-50%, 16px);
+        max-width: min(92vw, 520px);
+        background: var(--ink);
+        color: var(--bg);
+        padding: 13px 18px;
+        border-radius: 16px;
+        font-size: 14px;
+        line-height: 1.45;
+        box-shadow: 0 12px 32px #0004;
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          opacity 0.2s,
+          transform 0.2s;
+        z-index: 50;
+      }
+      .toast.show {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+      .toast.good {
+        background: var(--good);
+        color: #fff;
+      }
+      .toast.bad {
+        background: var(--bad);
+        color: #fff;
+      }
+      html[data-theme="dark"] .toast.good,
+      html[data-theme="dark"] .toast.bad {
+        color: #101115;
+      }
+      footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 11px;
+        padding: 0 16px 28px;
+      }
+      /* Flashcard */
+      .fcwrap {
+        perspective: 1400px;
+        margin: 16px 0 12px;
+      }
+      .fcard {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 260px;
+        cursor: pointer;
+        text-align: center;
+        color: var(--ink);
+        transform-style: preserve-3d;
+        transition: transform 0.6s var(--ease);
+        -webkit-tap-highlight-color: transparent;
+        user-select: none;
+      }
+      .fcard.flipped {
+        transform: rotateY(180deg);
+      }
+      .fcard.noanim {
+        transition: none;
+      }
+      .fcard:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+        border-radius: 22px;
+      }
+      .fface {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 22px 18px;
+        overflow: auto;
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        background: var(--card);
+        box-shadow: var(--shadow);
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+      }
+      .fback {
+        transform: rotateY(180deg);
+        background: var(--cardback);
+      }
+      .fside {
+        font-size: 11px;
+        font-weight: 750;
+        letter-spacing: 0.14em;
+        color: var(--muted);
+      }
+      .fword {
+        max-width: 100%;
+        font-size: clamp(28px, 8vw, 44px);
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+      }
+      .fback .fword {
+        color: var(--good);
+      }
+      .fsub {
+        font-size: 14px;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+      .fhint {
+        text-align: center;
+        font-size: 12px;
+        color: var(--muted);
+        min-height: 18px;
+      }
+      .fcact {
+        display: flex;
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .fcact button {
+        flex: 1;
+      }
+      .fcno {
+        background: var(--bad-soft);
+        color: var(--bad);
+      }
+      .fcyes {
+        background: var(--ink);
+        color: var(--bg);
+      }
+      #fcInfo {
+        text-align: center;
+        margin: 10px 0 0;
+        min-height: 18px;
+      }
+      #cards .categorybox {
+        margin: 0 0 4px;
+      }
+      #cards .qrow {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      #cards .seg .segbtn {
+        flex: 1;
+      }
+      @media (max-width: 420px) {
+        .panel {
+          padding: 18px;
+          border-radius: 22px;
+        }
+        header h1 {
+          font-size: 26px;
+        }
+        .tab {
+          font-size: 13px;
+          padding: 9px 2px;
+        }
+        .prompt {
+          min-height: 150px;
+        }
+        .prompt.answered .word {
+          font-size: clamp(17px, 4.7vw, 23px);
+        }
+        .answer-value {
+          font-size: clamp(17px, 4.8vw, 23px);
+        }
+        .answer-inner {
+          padding: 12px 6px;
+        }
+        .actions button {
+          padding: 13px 10px;
+        }
+        .fcard {
+          height: 240px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="brandrow">
+          <div class="brand">
+            <img class="logo" src="data:image/png;base64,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" alt="" width="36" height="36" />
+            Bahaya Laten
+          </div>
+          <button
+            type="button"
+            class="themebtn"
+            id="themeBtn"
+            aria-label="Ganti mode tampilan"
+            title="Ganti mode tampilan"
+          >
+            ☾
+          </button>
+        </div>
+        <div class="titlerow">
+          <div class="titletxt">
+            <h1 id="title">Latihan Kotoba</h1>
+            <p id="subtitle">50 soal acak • Jepang ↔ Indonesia</p>
+          </div>
+          <button
+            type="button"
+            class="small secondary catbtn"
+            id="toggleCategory"
+            aria-expanded="false"
+            aria-controls="categoryBox"
+          >
+            Kategori ▾
+          </button>
+        </div>
+        <div class="categorybox collapsed" id="categoryBox">
+          <div class="cathead">
+            <strong>Pilih kategori</strong>
+            <div style="display: flex; gap: 6px; align-items: center">
+              <button type="button" class="small secondary" id="allCats">
+                Pilih semua</button
+              >
+            </div>
+          </div>
+          <div class="category-content" id="categoryContent">
+            <p class="note">
+              Bisa memilih satu atau beberapa kategori sekaligus.
+            </p>
+            <div class="catgrid" id="categoryOptions"></div>
+            <div class="catfoot" id="selectedCount">Semua kategori dipilih</div>
+            <div class="qrow">
+              <span>Jumlah soal</span>
+              <div class="seg" id="qSeg"></div>
+            </div>
+          </div>
+        </div>
+        <nav class="tabs" aria-label="Menu">
+          <span class="tabpill" id="tabPill" aria-hidden="true"></span>
+          <button
+            type="button"
+            class="tab active"
+            id="tabQuiz"
+            aria-pressed="true"
+          >
+            Ujian
+          </button>
+          <button type="button" class="tab" id="tabReview" aria-pressed="false">
+            Hafalan<span class="badge hide" id="badge">0</span>
+          </button>
+          <button type="button" class="tab" id="tabCards" aria-pressed="false">
+            Kartu
+          </button>
+          <button type="button" class="tab" id="tabManage" aria-pressed="false">
+            Import
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="panel" id="quiz">
+        <div class="topline">
+          <span id="counter">Soal 1 dari 50</span
+          ><span id="scoreLive">Benar: 0</span>
+        </div>
+        <div class="progress"><div class="bar" id="bar"></div></div>
+        <div class="dirrow">
+          <span class="tag" id="direction">JEPANG → INDONESIA</span
+          ><button
+            type="button"
+            class="speakbtn secondary iconbtn"
+            id="speak"
+            aria-label="Dengarkan kotoba bahasa Jepang"
+            title="Dengarkan"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+          </button>
+        </div>
+        <div class="prompt" id="promptStage">
+          <div class="prompt-track">
+            <div class="question-side">
+              <div class="hint" id="instruction">Apa arti kotoba berikut?</div>
+              <div class="word jp" id="question">おきます</div>
+            </div>
+            <div class="answer-side" id="answerSide" aria-live="polite">
+              <div class="answer-inner">
+                <div class="answer-label">JAWABAN BENAR</div>
+                <div class="answer-value" id="answerReveal"></div>
+                <div class="answer-romaji" id="answerRomaji"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <input
+          id="answer"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="Tulis jawabanmu di sini"
+        />
+        <div class="actions">
+          <button class="primary" id="check">Periksa jawaban</button
+          ><button class="secondary" id="next" disabled>Lanjut →</button>
+        </div>
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+        <div class="smallrow">
+          <span id="rangeInfo">Rentang kotoba: nomor 1–150</span
+          ><span id="totalInfo">50 pertanyaan</span>
+        </div>
+        <button type="button" class="secondary wide hide" id="exitDrill">
+          Kembali ke latihan acak
+        </button>
+      </section>
+      <section class="panel result hide" id="result">
+        <div class="tag">SELESAI</div>
+        <h2>Latihan selesai!</h2>
+        <div class="score" id="finalScore">0/50</div>
+        <p id="summary"></p>
+        <div class="review hide" id="sessionReview">
+          <h2 class="sect">Hafalkan kotoba ini</h2>
+          <p class="note">Ini yang salah ditebak di sesi barusan.</p>
+          <div id="sessionList"></div>
+        </div>
+        <button class="primary wide" id="restart">Acak 50 soal lagi</button>
+        <button type="button" class="secondary wide hide" id="drillResult">
+          Latih kotoba yang salah
+        </button>
+      </section>
+      <section class="panel hide" id="review">
+        <h2 class="sect">Saran hafalan</h2>
+        <p class="note" id="reviewNote"></p>
+        <div class="tools hide" id="reviewTools">
+          <button type="button" class="primary small" id="drill">
+            Latih sekarang
+          </button>
+          <button
+            type="button"
+            class="secondary small"
+            id="mask"
+            aria-pressed="false"
+          >
+            Sembunyikan jawaban
+          </button>
+          <button type="button" class="small dangerbtn" id="clearMiss">
+            Kosongkan
+          </button>
+        </div>
+        <div id="missList"></div>
+      </section>
+      <section class="panel hide" id="cards">
+        <div class="topline">
+          <span id="fcCounter">Sisa 0 kartu</span
+          ><span id="fcStat">Hafal: 0/0</span>
+        </div>
+        <div class="progress"><div class="bar" id="fcBar"></div></div>
+        <div class="categorybox">
+          <div class="qrow" style="margin-top: 0">
+            <span>Sumber kartu</span>
+            <div class="seg" id="fcSource"></div>
+          </div>
+          <div class="qrow">
+            <span>Arah kartu</span>
+            <div class="seg" id="fcDir"></div>
+          </div>
+          <div class="catfoot" id="fcSetupNote"></div>
+        </div>
+        <div id="fcPlay">
+          <div class="dirrow" style="margin-top: 14px">
+            <span class="tag" id="fcDirTag">JEPANG → INDONESIA</span>
+            <button
+              type="button"
+              class="speakbtn secondary iconbtn"
+              id="fcSpeak"
+              aria-label="Dengarkan kotoba bahasa Jepang"
+              title="Dengarkan"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            </button>
+          </div>
+          <div class="fcwrap">
+            <div
+              class="fcard"
+              id="fcCard"
+              role="button"
+              tabindex="0"
+              aria-pressed="false"
+              aria-label="Kartu kotoba. Tekan untuk membalik."
+            >
+              <div class="fface">
+                <div class="fside" id="fcFSide"></div>
+                <div class="fword" id="fcFWord"></div>
+              </div>
+              <div class="fface fback">
+                <div class="fside" id="fcBSide"></div>
+                <div class="fword" id="fcBWord"></div>
+                <div class="fsub" id="fcBSub"></div>
+              </div>
+            </div>
+          </div>
+          <div class="fhint" id="fcHint">Ketuk kartu untuk melihat jawaban</div>
+          <div class="fcact">
+            <button type="button" class="fcno" id="fcNo" disabled>
+              ✗ Belum hafal
+            </button>
+            <button type="button" class="fcyes" id="fcYes" disabled>
+              ✓ Hafal
+            </button>
+          </div>
+          <p class="note" id="fcInfo" aria-live="polite"></p>
+        </div>
+        <div class="result hide" id="fcDone">
+          <div class="tag">SELESAI</div>
+          <h2 id="fcDoneTitle">Semua kartu selesai!</h2>
+          <div class="score" id="fcScore">0/0</div>
+          <p id="fcDoneText"></p>
+          <button type="button" class="primary wide" id="fcRestart">
+            Kartu baru
+          </button>
+          <button type="button" class="secondary wide hide" id="fcRetry">
+            Ulangi yang belum hafal
+          </button>
+        </div>
+      </section>
+      <section class="panel hide" id="manage">
+        <div class="stats">
+          <div class="stat"><b id="stBuiltin">150</b><span>BAWAAN</span></div>
+          <div class="stat"><b id="stCustom">0</b><span>TAMBAHAN</span></div>
+          <div class="stat"><b id="stTotal">150</b><span>TOTAL</span></div>
+        </div>
+        <div class="warnbox hide" id="storageWarn">
+          Penyimpanan browser tidak tersedia. Kotoba tambahan hanya bertahan
+          sampai halaman ini ditutup.
+        </div>
+        <h2 class="sect">Import Kotoba</h2>
+        <p class="note">
+          Tambahkan kotoba sendiri dari file CSV atau JSON. Kotoba bawaan Doushi
+          1–3 dan Meishi 1–5 tidak akan berubah.
+        </p>
+        <label class="filebtn" for="file">Pilih file CSV / JSON</label>
+        <input
+          type="file"
+          id="file"
+          accept=".csv,.json,text/csv,application/json,text/plain,application/vnd.ms-excel,text/comma-separated-values"
+        />
+        <details class="format">
+          <summary>Lihat format file</summary>
+          <div>CSV (baris pertama harus <b>jp,id</b>):</div>
+          <pre>
+jp,id
+たべます,MAKAN
+のみます,MINUM
+べんきょうします,BELAJAR</pre>
+          <div>JSON:</div>
+          <pre>
+[
+  {
+    "jp": "たべます",
+    "id": "MAKAN"
+  },
+  {
+    "jp": "のみます",
+    "id": "MINUM"
+  }
+]</pre>
+        </details>
+        <div class="report hide" id="report" aria-live="polite"></div>
+        <div class="divider"></div>
+        <h2 class="sect">Cadangan data</h2>
+        <p class="note">
+          Simpan daftar Hafalan dan kotoba tambahan ke satu file, supaya aman
+          kalau data browser terhapus. Saat dipulihkan, datanya digabung dan
+          tidak menimpa yang sudah ada.
+        </p>
+        <div class="row2">
+          <button type="button" class="secondary" id="backup">
+            Ekspor cadangan</button
+          ><label
+            class="filebtn"
+            for="restoreFile"
+            style="min-height: 44px; flex: 1; min-width: 140px"
+            >Pulihkan cadangan</label
+          >
+        </div>
+        <input
+          type="file"
+          id="restoreFile"
+          accept=".json,application/json,text/plain"
+        />
+        <div id="installBox" class="hide">
+          <div class="divider"></div>
+          <h2 class="sect">Pasang sebagai aplikasi</h2>
+          <p class="note">
+            Buka dari layar utama tanpa bilah browser, dan bisa dipakai offline.
+          </p>
+          <button type="button" class="primary wide" id="installBtn">
+            Pasang aplikasi
+          </button>
+        </div>
+        <div class="actions hide" id="importBtns">
+          <button type="button" class="primary" id="doImport" disabled>
+            Impor</button
+          ><button type="button" class="secondary" id="cancelImport">
+            Batal
+          </button>
+        </div>
+        <div class="divider"></div>
+        <div class="listhead">
+          <h2 class="sect" id="listTitle">Kotoba tambahan (0)</h2>
+          <button type="button" class="small dangerbtn hide" id="clearAll">
+            Hapus semua
+          </button>
+        </div>
+        <input
+          id="search"
+          class="hide"
+          placeholder="Cari kotoba tambahan"
+          aria-label="Cari kotoba tambahan"
+        />
+        <div id="list"></div>
+        <button type="button" class="secondary hide" id="more">
+          Tampilkan lebih banyak
+        </button>
+      </section>
+    </main>
+    <footer>
+      Materi mengikuti daftar kotoba Bahaya Laten yang kamu kirim.
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script>
+      /* ===== Data bawaan (nomor 1–150, tidak pernah diubah/dihapus) ===== */
+      const vocabulary = [
+        { no: 1, jp: "おきます", id: "BANGUN" },
+        { no: 2, jp: "ねます", id: "TIDUR" },
+        { no: 3, jp: "はたらきます", id: "BEKERJA" },
+        { no: 4, jp: "やすみます", id: "ISTIRAHAT" },
+        { no: 5, jp: "べんきょうします", id: "BELAJAR" },
+        { no: 6, jp: "いきます", id: "PERGI" },
+        { no: 7, jp: "きます", id: "DATANG" },
+        { no: 8, jp: "かえります", id: "PULANG" },
+        { no: 9, jp: "たべます", id: "MAKAN" },
+        { no: 10, jp: "のみます", id: "MINUM" },
+        { no: 11, jp: "すいます", id: "MENGHISAP (ROKOK)" },
+        { no: 12, jp: "よみます", id: "MEMBACA" },
+        { no: 13, jp: "みます", id: "MELIHAT" },
+        { no: 14, jp: "ききます", id: "MENDENGARKAN" },
+        { no: 15, jp: "かきます", id: "MENULIS" },
+        { no: 16, jp: "かいます", id: "MEMBELI" },
+        { no: 17, jp: "とります", id: "MEMOTRET" },
+        { no: 18, jp: "じっしゅうします", id: "PRAKTEK" },
+        { no: 19, jp: "ピンポンします", id: "BERMAIN PINGPONG" },
+        { no: 20, jp: "はじめます", id: "MEMULAI" },
+        { no: 21, jp: "おわります", id: "SELESAI" },
+        { no: 22, jp: "かかります", id: "MEMERLUKAN (WAKTU)" },
+        { no: 23, jp: "きります", id: "MEMOTONG" },
+        { no: 24, jp: "しゅうりします", id: "MEMPERBAIKI" },
+        { no: 25, jp: "あげます", id: "MEMBERI" },
+        { no: 26, jp: "もらいます", id: "MENERIMA" },
+        { no: 27, jp: "かします", id: "MEMINJAMKAN" },
+        { no: 28, jp: "かります", id: "MEMINJAM" },
+        { no: 29, jp: "おしえます", id: "MENGAJARKAN" },
+        { no: 30, jp: "ならいます", id: "BELAJAR (KEPADA)" },
+        { no: 31, jp: "おくります", id: "MENGIRIM" },
+        { no: 32, jp: "つきます", id: "SAMPAI / TIBA" },
+        { no: 33, jp: "かけます", id: "MENELEPON" },
+        { no: 34, jp: "あいます", id: "BERTEMU" },
+        { no: 35, jp: "あります", id: "ADA" },
+        { no: 36, jp: "わかります", id: "MENGERTI" },
+        { no: 37, jp: "います", id: "ADA / PUNYA (BENDA HIDUP)" },
+        { no: 38, jp: "あります", id: "ADA / PUNYA (BENDA MATI)" },
+        { no: 39, jp: "います", id: "BERADA (BENDA HIDUP)" },
+        { no: 40, jp: "せんたくします", id: "MENCUCI PAKAIAN" },
+        { no: 41, jp: "そうじします", id: "MEMBERSIHKAN" },
+        { no: 42, jp: "つくります", id: "MEMBUAT" },
+        { no: 43, jp: "だします", id: "MENGELUARKAN" },
+        { no: 44, jp: "かえます", id: "MENUKAR" },
+        { no: 45, jp: "あそびます", id: "BERMAIN" },
+        { no: 46, jp: "さんぽします", id: "JALAN-JALAN" },
+        { no: 47, jp: "かいものします", id: "BERBELANJA" },
+        { no: 48, jp: "けんぶつします", id: "MELANCONG" },
+        { no: 49, jp: "けんがくします", id: "MENINJAU" },
+        { no: 50, jp: "けっこんします", id: "MENIKAH" },
+        { no: 51, jp: "はいります", id: "MASUK" },
+        { no: 52, jp: "でます", id: "KELUAR" },
+        { no: 53, jp: "はなします", id: "BERBICARA" },
+        { no: 54, jp: "いいます", id: "BERKATA" },
+        { no: 55, jp: "まちます", id: "MENUNGGU" },
+        { no: 56, jp: "いそぎます", id: "BURU-BURU" },
+        { no: 57, jp: "よびます", id: "MEMANGGIL" },
+        { no: 58, jp: "みせます", id: "MEMPERLIHATKAN" },
+        { no: 59, jp: "おしえます", id: "MEMBERITAHU" },
+        { no: 60, jp: "おぼえます", id: "MENGINGAT" },
+        { no: 61, jp: "ふります", id: "TURUN (HUJAN)" },
+        { no: 62, jp: "とります", id: "MENGAMBIL" },
+        { no: 63, jp: "たちます", id: "BERDIRI" },
+        { no: 64, jp: "すわります", id: "DUDUK" },
+        { no: 65, jp: "おきます", id: "MELETAKKAN" },
+        { no: 66, jp: "もちます", id: "MEMBAWA" },
+        { no: 67, jp: "つけます", id: "MENYALAKAN" },
+        { no: 68, jp: "けします", id: "MEMADAMKAN" },
+        { no: 69, jp: "あけます", id: "MEMBUKA" },
+        { no: 70, jp: "しめます", id: "MENUTUP" },
+        { no: 71, jp: "てつだいます", id: "MEMBANTU" },
+        { no: 72, jp: "つかいます", id: "MENGGUNAKAN" },
+        { no: 73, jp: "しります", id: "TAHU / KENAL" },
+        { no: 74, jp: "すみます", id: "TINGGAL" },
+        { no: 75, jp: "うります", id: "MENJUAL" },
+        { no: 76, jp: "きます", id: "MEMAKAI (PAKAIAN)" },
+        { no: 77, jp: "かえします", id: "MENGEMBALIKAN" },
+        { no: 78, jp: "はらいます", id: "MEMBAYAR" },
+        { no: 79, jp: "のります", id: "NAIK" },
+        { no: 80, jp: "おります", id: "TURUN" },
+        { no: 81, jp: "とまります", id: "BERHENTI (MESIN)" },
+        { no: 82, jp: "あるきます", id: "BERJALAN" },
+        { no: 83, jp: "やくにたちます", id: "BERMANFAAT" },
+        { no: 84, jp: "いります", id: "PERLU" },
+        { no: 85, jp: "こまります", id: "SUSAH / BINGUNG" },
+        { no: 86, jp: "なくします", id: "MENGHILANGKAN" },
+        { no: 87, jp: "ぬぎます", id: "MELEPAS (PAKAIAN)" },
+        { no: 88, jp: "さわります", id: "MENYENTUH" },
+        { no: 89, jp: "わらいます", id: "TERTAWA" },
+        { no: 90, jp: "わすれます", id: "LUPA" },
+        { no: 91, jp: "いれます", id: "MEMASUKKAN" },
+        { no: 92, jp: "だします", id: "MENGELUARKAN" },
+        { no: 93, jp: "とめます", id: "MENGHENTIKAN" },
+        { no: 94, jp: "しんぱいします", id: "KHAWATIR" },
+        { no: 95, jp: "きをつけます", id: "BERHATI-HATI" },
+        { no: 96, jp: "もっていきます", id: "MEMBAWA PERGI" },
+        { no: 97, jp: "もってきます", id: "MEMBAWA DATANG" },
+        { no: 98, jp: "なおります", id: "SEMBUH" },
+        { no: 99, jp: "なおします", id: "MEMPERBAIKI" },
+        { no: 100, jp: "ひきます", id: "BERMAIN (PIANO)" },
+        { no: 101, jp: "うたいます", id: "BERNYANYI" },
+        { no: 102, jp: "およぎます", id: "BERENANG" },
+        { no: 103, jp: "うんてんします", id: "MENYETIR" },
+        { no: 104, jp: "あらいます", id: "MENCUCI" },
+        { no: 105, jp: "あびます", id: "MANDI" },
+        { no: 106, jp: "でかけます", id: "MENINGGALKAN RUMAH" },
+        { no: 107, jp: "ノックします", id: "MENGETUK PINTU" },
+        { no: 108, jp: "こしょうします", id: "RUSAK" },
+        { no: 109, jp: "ききます", id: "BERTANYA" },
+        { no: 110, jp: "とまります", id: "MENGINAP" },
+        { no: 111, jp: "やめます", id: "BERHENTI (KEGIATAN)" },
+        { no: 112, jp: "おもいます", id: "MENGIRA" },
+        { no: 113, jp: "わたります", id: "MENYEBRANG" },
+        { no: 114, jp: "まがります", id: "BELOK" },
+        { no: 115, jp: "ちゅういします", id: "MEMPERHATIKAN" },
+        { no: 116, jp: "のりかえます", id: "GANTI KENDARAAN" },
+        { no: 117, jp: "うまれます", id: "LAHIR" },
+        { no: 118, jp: "しつもんします", id: "BERTANYA" },
+        { no: 119, jp: "かきます", id: "MENGGAMBAR" },
+        { no: 120, jp: "くみたてます", id: "MERAKIT" },
+        { no: 121, jp: "ぶんかいします", id: "MEMBONGKAR" },
+        { no: 122, jp: "せつめいします", id: "MENJELASKAN" },
+        { no: 123, jp: "しらべます", id: "MEMERIKSA" },
+        { no: 124, jp: "かんがえます", id: "BERPIKIR" },
+        { no: 125, jp: "うごきます", id: "BERGERAK" },
+        { no: 126, jp: "おします", id: "MENEKAN" },
+        { no: 127, jp: "ひきます", id: "MENARIK" },
+        { no: 128, jp: "つきます", id: "MENYALA" },
+        { no: 129, jp: "きえます", id: "PADAM" },
+        { no: 130, jp: "みえます", id: "KELIHATAN" },
+        { no: 131, jp: "きこえます", id: "KEDENGARAN" },
+        { no: 132, jp: "できます", id: "BISA / JADI (SELESAI)" },
+        { no: 133, jp: "ちょうせつします", id: "MENGESET / MENYETEL" },
+        { no: 134, jp: "そうさします", id: "MENGOPERASIKAN" },
+        { no: 135, jp: "しょくじします", id: "MAKAN (BERSAMA)" },
+        { no: 136, jp: "わたします", id: "MENYERAHKAN" },
+        { no: 137, jp: "なります", id: "MENJADI" },
+        { no: 138, jp: "たたきます", id: "MEMUKUL" },
+        { no: 139, jp: "きこくします", id: "PULANG KE TANAH AIR" },
+        { no: 140, jp: "かぶります", id: "MEMAKAI (TOPI)" },
+        { no: 141, jp: "やぶります", id: "MENYOBEK" },
+        { no: 142, jp: "はります", id: "MENEMPELKAN" },
+        { no: 143, jp: "なきます", id: "MENANGIS" },
+        { no: 144, jp: "りょこうします", id: "BERWISATA" },
+        { no: 145, jp: "とびます", id: "TERBANG" },
+        { no: 146, jp: "はきます", id: "MEMAKAI (CELANA)" },
+        { no: 147, jp: "やみます", id: "BERHENTI (HUJAN)" },
+        { no: 148, jp: "けんかします", id: "BERKELAHI" },
+        { no: 149, jp: "かたづけます", id: "MERAPIHKAN" },
+        { no: 150, jp: "がんばります", id: "BERSUNGGUH-SUNGGUH" },
+      ];
+      Object.freeze(vocabulary);
+      vocabulary.forEach((v) => Object.freeze(v));
+
+      // Meishi (名詞): transkripsi daftar 1-250 dari foto yang diberikan.
+      const meishiRaw = `
+せかい|DUNIA
+アジア|ASIA
+ヨーロッパ|EROPA
+アフリカ|AFRIKA
+にほん|JEPANG
+インドネシア|INDONESIA
+ちゅうごく|CHINA
+かんこく|KOREA SELATAN
+マレーシア|MALAYSIA
+タイ|THAILAND
+フィリピン|FILIPINA
+ベトナム|VIETNAM
+シンガポール|SINGAPURA
+ブルネイ|BRUNEI
+ホンコン|HONGKONG
+インド|INDIA
+サウジアラビア|SAUDI ARABIA
+オーストラリア|AUSTRALIA
+イギリス|INGGRIS
+ドイツ|JERMAN
+フランス|PERANCIS
+イタリア|ITALIA
+オランダ|BELANDA
+スペイン|SPANYOL
+ロシア|RUSIA
+アメリカ|AMERIKA
+カナダ|KANADA
+ほん|BUKU
+じしょ|KAMUS
+しんぶん|KORAN
+ざっし|MAJALAH
+はこ|KOTAK
+かばん|TAS
+かぎ|KUNCI
+えんぴつ|PENSIL
+ボールペン|BALLPOINT
+ペン|PULPEN
+ノート|BUKU CATATAN
+かみ|KERTAS
+たばこ|ROKOK
+マッチ|KOREK API
+はいざら|ASBAK
+ライター|KOREK GAS
+つくえ|MEJA
+いす|KURSI
+まど|JENDELA
+でんき|LAMPU LISTRIK
+スイッチ|SAKLAR
+ドア|PINTU
+テレビ|TELEVISI
+ラジオ|RADIO
+とけい|JAM
+カメラ|KAMERA
+じどうしゃ|MOBIL
+いえ|RUMAH
+にわ|HALAMAN
+かいしゃ|PERUSAHAAN
+じむしょ|KANTOR
+うけつけ|BAGIAN PENERIMA TAMU
+ロビー|LOBBY
+へや|KAMAR
+おてあらい|TOILET
+きょうしつ|RUANG KELAS
+しょくどう|KANTIN
+せんもん|JURUSAN/KEAHLIAN
+でんき|LISTRIK
+きかい|MESIN
+コンピューター|KOMPUTER
+あさ|PAGI
+ひる|SIANG
+ばん|MALAM
+ごぜん|A.M (SEBELUM JAM 12 SIANG)
+ごご|P.M (SETELAH JAM 12 SIANG)
+ここ|DI SINI
+えき|STASIUN
+こうじょう|PABRIK
+ぎんこう|BANK
+びょういん|RUMAH SAKIT
+デパート|DEPARTMENT STORE
+ほんや|TOKO BUKU
+とこや|TEMPAT PANGKAS RAMBUT
+たんじょうび|HARI ULANG TAHUN
+ひこうき|PESAWAT
+しんかんせん|KERETA SUPER CEPAT
+でんしゃ|KERETA LISTRIK
+ちかてつ|KERETA BAWAH TANAH
+タクシー|TAKSI
+バス|BIS
+じてんしゃ|SEPEDA
+あるいて|JALAN KAKI
+ふね|KAPAL LAUT
+ひとりで|SENDIRIAN
+ともだちと|BERSAMA TEMAN
+こいびとと|BERSAMA PACAR
+あさごはん|MAKAN PAGI
+ひるごはん|MAKAN SIANG
+ばんごはん|MAKAN MALAM
+たべもの|MAKANAN
+ごはん|NASI
+パン|ROTI
+にく|DAGING
+さかな|IKAN
+たまご|TELUR
+やさい|SAYURAN
+くだもの|BUAH-BUAHAN
+りんご|APEL
+みかん|JERUK
+バナナ|PISANG
+ぶどう|ANGGUR
+パイナップル|NANAS
+すいか|SEMANGKA
+のみもの|MINUMAN
+コーヒー|KOPI
+こうちゃ|TEH
+おちゃ|TEH JEPANG
+ぎゅうにゅう|SUSU SAPI
+ジュース|JUS
+ビール|BIR
+ウイスキー|WISKY
+おさけ|SAKE
+みず|AIR
+シャツ|BAJU
+ネクタイ|DASI
+くつ|SEPATU
+くすり|OBAT
+はな|BUNGA
+てがみ|SURAT
+きって|PERANGKO
+ふうとう|AMPLOP
+エアメール|POS UDARA
+はがき|KARTU POS
+えはがき|KARTU POS BERGAMBAR
+きっぷ|KARCIS
+えいが|FILM
+こうぎ|KULIAH
+はし|SUMPIT
+スプーン|SENDOK
+フォーク|GARPU
+ナイフ|PISAU
+ドライバー|OBENG
+スパナ|KUNCI PAS
+ペンチ|TANG
+はさみ|GUNTING
+かぞく|KELUARGA
+きょうだい|SAUDARA
+おとうさん|BAPAK (ORANG LAIN)
+おかあさん|IBU (ORANG LAIN)
+おにいさん|KAKAK LAKI-LAKI (ORANG LAIN)
+おねえさん|KAKAK PEREMPUAN (ORANG LAIN)
+おとうとさん|ADIK LAKI-LAKI (ORANG LAIN)
+いもうとさん|ADIK PEREMPUAN (ORANG LAIN)
+にもつ|BARANG
+カタログ|KATALOG
+レポート|LAPORAN
+おかね|UANG
+やま|GUNUNG
+かわ|SUNGAI
+まち|KOTA
+うみ|LAUT
+ぶたにく|DAGING BABI
+とりにく|DAGING AYAM
+ぎゅうにく|DAGING SAPI
+りょうり|MASAKAN
+スポーツ|OLAHRAGA
+ピンポン|PINGPONG/TENIS MEJA
+テニス|TENIS LAPANGAN
+サッカー|SEPAK BOLA
+スキー|SKI
+やきゅう|BASEBALL
+おんがく|MUSIK
+うた|LAGU
+ギター|GITAR
+ダンス|DANSA
+かんじ|HURUF KANJI
+ひらがな|HURUF HIRAGANA
+カタカナ|HURUF KATAKANA
+ローマじ|HURUF ROMAWI
+ゆうびんきょく|KANTOR POS
+ポスト|BIS SURAT
+レストラン|RESTORAN
+がっこう|SEKOLAH
+たいしかん|KANTOR KEDUBES
+パスポート|PASPOR
+こうえん|TAMAN
+ビル|GEDUNG
+おとこのひと|LAKI-LAKI
+おんなのひと|PEREMPUAN
+うえ|ATAS
+した|BAWAH
+まえ|DEPAN
+うしろ|BELAKANG
+みぎ|KANAN
+ひだり|KIRI
+なか|DALAM
+そと|LUAR
+あいだ|ANTARA
+てんき|CUACA
+はれ|CERAH
+くもり|MENDUNG
+あめ|HUJAN
+ゆき|SALJU
+りょこう|REKREASI/TAMASYA
+おみやげ|OLEH-OLEH
+しごと|PEKERJAAN
+せんせい|GURU
+サラリーマン|KARYAWAN
+おまわりさん|POLISI
+おいしゃさん|DOKTER
+エンジニア|AHLI MESIN
+ラジカセ|RADIO KASET
+しお|GARAM
+さとう|GULA
+しょうゆ|KECAP ASIN
+せっけん|SABUN
+タオル|HANDUK
+はみがき|PASTA GIGI
+はブラシ|SIKAT GIGI
+シャンプー|SAMPO
+かさ|PAYUNG
+ふく|PAKAIAN
+きもの|PAKAIAN KHAS JEPANG
+かお|WAJAH
+かみ|RAMBUT
+め|MATA
+みみ|TELINGA
+はな|HIDUNG
+くち|MULUT
+は|GIGI
+て|TANGAN
+あし|KAKI
+でんきせいひん|PERALATAN LISTRIK
+れいぞうこ|LEMARI ES
+すいはんき|RICE COOKER
+そうじき|ALAT PENGHISAP DEBU
+せんたくき|MESIN CUCI
+オーブン|OVEN
+コート|MANTEL / JAS
+セーター|SWEATER
+ぼうし|TOPI
+てぶくろ|SARUNG TANGAN
+マフラー|SYAL
+こうさてん|PEREMPATAN
+しんごう|LAMPU MERAH
+しゅみ|HOBBY
+じぶん|SENDIRI
+みせ|TOKO
+ねだん|HARGA
+わすれもの|BARANG KETINGGALAN
+もちぬし|PEMILIK
+きゃく|TAMU
+`;
+      const meishi = meishiRaw
+        .trim()
+        .split("\n")
+        .map((line, i) => {
+          const [jp, id] = line.split("|");
+          return {
+            no: i + 1,
+            jp,
+            id,
+            category: "Meishi " + (Math.floor(i / 50) + 1),
+            type: "meishi",
+          };
+        });
+      const doshi = vocabulary.map((v) => ({
+        ...v,
+        category: "Doushi " + (Math.floor((v.no - 1) / 50) + 1),
+        type: "doshi",
+      }));
+
+      const QCOUNTS = [10, 25, 50, 100];
+      function loadQCount() {
+        try {
+          const n = parseInt(
+            localStorage.getItem("bahayalaten.jumlahSoal"),
+            10,
+          );
+          if (QCOUNTS.indexOf(n) >= 0) return n;
+        } catch (e) {}
+        return 50;
+      }
+      let QCOUNT = loadQCount();
+      const MAX_CUSTOM = 5000,
+        MAX_FILE = 2 * 1024 * 1024,
+        MAX_JP = 60,
+        MAX_ID = 100;
+      const STORE_KEY = "bahayalaten.kotoba.custom.v1";
+      const JP_RE = /[぀-ヿ㐀-䶿一-鿿]/;
+      const $ = (id) => document.getElementById(id);
+      const SYNTH = (() => {
+        try {
+          return window.speechSynthesis || null;
+        } catch (e) {
+          return null;
+        }
+      })();
+      function el(tag, cls, text) {
+        const e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text !== undefined && text !== null) e.textContent = text;
+        return e;
+      }
+      function shuffle(arr) {
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+      }
+      function normalize(s) {
+        return String(s)
+          .toLocaleLowerCase("id")
+          .replace(/[-–]/g, " ")
+          .replace(/[.,!?;:]/g, "")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+      function uniq(a) {
+        return Array.from(new Set(a));
+      }
+      let toastTimer = 0;
+      function toast(msg, kind) {
+        const t = $("toast");
+        t.textContent = msg;
+        t.className = "toast show " + (kind || "");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(
+          () => {
+            t.className = "toast";
+          },
+          kind === "bad" ? 5500 : 3500,
+        );
+      }
+
+      /* ===== Konversi kana → romaji (Hepburn) + kunci pembanding ===== */
+      const KANA = {};
+      (function () {
+        const add = (chars, romas) => {
+          const r = romas.split(" ");
+          Array.from(chars).forEach((c, i) => {
+            KANA[c] = r[i];
+          });
+        };
+        add("あいうえお", "a i u e o");
+        add("かきくけこ", "ka ki ku ke ko");
+        add("がぎぐげご", "ga gi gu ge go");
+        add("さしすせそ", "sa shi su se so");
+        add("ざじずぜぞ", "za ji zu ze zo");
+        add("たちつてと", "ta chi tsu te to");
+        add("だぢづでど", "da ji zu de do");
+        add("なにぬねの", "na ni nu ne no");
+        add("はひふへほ", "ha hi fu he ho");
+        add("ばびぶべぼ", "ba bi bu be bo");
+        add("ぱぴぷぺぽ", "pa pi pu pe po");
+        add("まみむめも", "ma mi mu me mo");
+        add("やゆよ", "ya yu yo");
+        add("らりるれろ", "ra ri ru re ro");
+        add("わをん", "wa o n");
+        add("ぁぃぅぇぉ", "a i u e o");
+        add("ゃゅょゎ", "ya yu yo wa");
+        add("ゔゕゖ", "vu ka ke");
+      })();
+      const YOON_C = {
+        き: "ky",
+        し: "sh",
+        ち: "ch",
+        に: "ny",
+        ひ: "hy",
+        み: "my",
+        り: "ry",
+        ぎ: "gy",
+        じ: "j",
+        ぢ: "j",
+        び: "by",
+        ぴ: "py",
+      };
+      const SMALL_Y = { ゃ: "a", ゅ: "u", ょ: "o" };
+      const FOREIGN = {
+        てぃ: "thi",
+        でぃ: "dhi",
+        とぅ: "twu",
+        どぅ: "dwu",
+        てゅ: "thu",
+        でゅ: "dhu",
+        ふぁ: "fa",
+        ふぃ: "fi",
+        ふぇ: "fe",
+        ふぉ: "fo",
+        ふゅ: "fyu",
+        うぃ: "wi",
+        うぇ: "we",
+        うぉ: "wo",
+        しぇ: "she",
+        じぇ: "je",
+        ちぇ: "che",
+        つぁ: "tsa",
+        つぃ: "tsi",
+        つぇ: "tse",
+        つぉ: "tso",
+        いぇ: "ye",
+        ゔぁ: "va",
+        ゔぃ: "vi",
+        ゔぇ: "ve",
+        ゔぉ: "vo",
+        ゔゅ: "vyu",
+      };
+      function toHira(s) {
+        return s.replace(/[ァ-ヶ]/g, (c) =>
+          String.fromCharCode(c.charCodeAt(0) - 0x60),
+        );
+      }
+      function kanaToRomaji(src) {
+        const s = toHira(String(src).normalize("NFKC"));
+        const out = [];
+        let gem = false,
+          lastN = false;
+        const emit = (tok) => {
+          if (lastN && /^[aiueoy]/.test(tok)) out.push("'");
+          lastN = false;
+          if (gem) {
+            if (/^[a-z]/.test(tok) && !/^[aiueo]/.test(tok))
+              tok = (tok.indexOf("ch") === 0 ? "t" : tok[0]) + tok;
+            gem = false;
+          }
+          out.push(tok);
+        };
+        for (let i = 0; i < s.length; i++) {
+          const c = s[i],
+            d = s[i + 1];
+          if (c === "っ") {
+            gem = true;
+            continue;
+          }
+          if (c === "ー") {
+            const p = out.length ? out[out.length - 1] : "";
+            if (/[aiueo]$/.test(p)) out.push(p[p.length - 1]);
+            continue;
+          }
+          if (d && FOREIGN[c + d]) {
+            emit(FOREIGN[c + d]);
+            i++;
+            continue;
+          }
+          if (d && YOON_C[c] && SMALL_Y[d]) {
+            emit(YOON_C[c] + SMALL_Y[d]);
+            i++;
+            continue;
+          }
+          if (KANA[c] !== undefined) {
+            emit(KANA[c]);
+            if (c === "ん") lastN = true;
+            continue;
+          }
+          emit(c.toLowerCase());
+        }
+        return out.join("");
+      }
+      /* Kunci kanonik: hiragana / katakana / romaji (Hepburn, Kunrei, varian vokal panjang) → string yang sama */
+      function canon(r) {
+        r = String(r).normalize("NFKC").toLowerCase();
+        r = r
+          .replace(/[āâ]/g, "aa")
+          .replace(/[īî]/g, "ii")
+          .replace(/[ūû]/g, "uu")
+          .replace(/[ēê]/g, "ee")
+          .replace(/[ōô]/g, "oo");
+        r = r.replace(/[\s\-'’‘`.,、。・!?]/g, "");
+        r = r.replace(/ou/g, "oo").replace(/ei/g, "ee");
+        r = r.replace(/cch/g, "tch").replace(/cy/g, "ty");
+        r = r.replace(/sh(?=[aueo])/g, "sy").replace(/sh(?=i)/g, "s");
+        r = r.replace(/ch(?=[aueo])/g, "ty").replace(/ch(?=i)/g, "t");
+        r = r
+          .replace(/jy/g, "zy")
+          .replace(/dy/g, "zy")
+          .replace(/j(?=[aueo])/g, "zy")
+          .replace(/j(?=i)/g, "z");
+        r = r
+          .replace(/tsu/g, "tu")
+          .replace(/fu/g, "hu")
+          .replace(/du/g, "zu")
+          .replace(/di/g, "zi")
+          .replace(/wo/g, "o");
+        return r;
+      }
+      function jpKey(s) {
+        return canon(kanaToRomaji(s));
+      }
+      function normId(s) {
+        return normalize(s);
+      }
+      function idVariants(a) {
+        const set = new Set(),
+          strip = (s) => s.replace(/\([^)]*\)/g, " "),
+          add = (s) => {
+            const n = normId(s);
+            if (n) set.add(n);
+          };
+        add(a);
+        add(strip(a));
+        a.split("/").forEach((p) => {
+          add(p);
+          add(strip(p));
+        });
+        return set;
+      }
+      function romajiOf(jp) {
+        const n = String(jp).normalize("NFKC");
+        return /^[぀-ヿ\s]+$/.test(n) ? kanaToRomaji(n).trim() : "";
+      }
+      function pairKey(jp, id) {
+        return (
+          toHira(String(jp).normalize("NFKC")).replace(/\s+/g, "") +
+          "|" +
+          normalize(id)
+        );
+      }
+
+      /* ===== Penyimpanan kotoba tambahan (localStorage) ===== */
+      let storageOK = true,
+        corruptNote = false;
+      function cleanJp(s) {
+        return String(s)
+          .normalize("NFKC")
+          .replace(/[\u0000-\u001F\u007F]/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+      function cleanId(s) {
+        return String(s)
+          .normalize("NFC")
+          .replace(/[\u0000-\u001F\u007F]/g, " ")
+          .replace(/\s+/g, " ")
+          .trim()
+          .toLocaleUpperCase("id");
+      }
+      function loadCustom() {
+        let raw = null;
+        try {
+          raw = localStorage.getItem(STORE_KEY);
+        } catch (e) {
+          storageOK = false;
+          return [];
+        }
+        if (!raw) return [];
+        let arr;
+        try {
+          const d = JSON.parse(raw);
+          arr = Array.isArray(d) ? d : d && d.items;
+          if (!Array.isArray(arr)) throw new Error("format");
+        } catch (e) {
+          try {
+            localStorage.setItem(STORE_KEY + ".rusak", raw);
+          } catch (_) {}
+          corruptNote = true;
+          return [];
+        }
+        const seen = new Set(vocabulary.map((v) => pairKey(v.jp, v.id))),
+          out = [];
+        for (const o of arr) {
+          if (!o || typeof o.jp !== "string" || typeof o.id !== "string")
+            continue;
+          const jp = cleanJp(o.jp),
+            id = cleanId(o.id);
+          if (!jp || !id || !JP_RE.test(jp)) continue;
+          const k = pairKey(jp, id);
+          if (seen.has(k)) continue;
+          seen.add(k);
+          out.push({ jp, id, k });
+          if (out.length >= MAX_CUSTOM) break;
+        }
+        return out;
+      }
+      function persist() {
+        if (!storageOK) return true;
+        try {
+          localStorage.setItem(
+            STORE_KEY,
+            JSON.stringify({
+              v: 1,
+              items: customVocab.map((v) => ({ jp: v.jp, id: v.id })),
+            }),
+          );
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+      let customVocab = loadCustom();
+      function allVocab() {
+        return doshi.concat(
+          meishi,
+          customVocab.map((v) => ({
+            ...v,
+            category: v.category || "Tambahan",
+            type: "custom",
+          })),
+        );
+      }
+
+      /* ===== Latihan ===== */
+      const CATEGORY_NAMES = [
+        "Doushi 1",
+        "Doushi 2",
+        "Doushi 3",
+        "Meishi 1",
+        "Meishi 2",
+        "Meishi 3",
+        "Meishi 4",
+        "Meishi 5",
+        "Tambahan",
+      ];
+      let selectedCategories = new Set(CATEGORY_NAMES);
+      function renderCategoryOptions() {
+        const box = $("categoryOptions");
+        box.textContent = "";
+        CATEGORY_NAMES.forEach((name) => {
+          const lab = el("label", "catoption");
+          const cb = el("input");
+          cb.type = "checkbox";
+          cb.value = name;
+          cb.checked = selectedCategories.has(name);
+          cb.addEventListener("change", () => {
+            if (cb.checked) selectedCategories.add(name);
+            else selectedCategories.delete(name);
+            updateCategoryCount();
+            if (view === "cards") startCards();
+            else if (!drillMode) start();
+          });
+          lab.append(cb, document.createTextNode(name));
+          box.appendChild(lab);
+        });
+        updateCategoryCount();
+      }
+      function updateCategoryCount() {
+        const n = selectedCategories.size;
+        $("selectedCount").textContent =
+          n === CATEGORY_NAMES.length
+            ? "Semua kategori dipilih"
+            : n
+              ? `${n} kategori dipilih`
+              : "Pilih minimal satu kategori";
+        $("allCats").textContent =
+          n === CATEGORY_NAMES.length ? "Batalkan semua" : "Pilih semua";
+      }
+      function setCategoryCollapsed(collapsed) {
+        const box = $("categoryBox"),
+          btn = $("toggleCategory");
+        box.classList.toggle("collapsed", collapsed);
+        btn.textContent = collapsed ? "Kategori ▾" : "Kategori ▴";
+        btn.setAttribute("aria-expanded", String(!collapsed));
+        try {
+          localStorage.setItem(
+            "bahayalaten.kategoriTertutup",
+            collapsed ? "1" : "0",
+          );
+        } catch (e) {}
+      }
+      function renderQSeg() {
+        const box = $("qSeg");
+        box.textContent = "";
+        QCOUNTS.forEach((n) => {
+          const b = el(
+            "button",
+            "segbtn" + (n === QCOUNT ? " active" : ""),
+            String(n),
+          );
+          b.type = "button";
+          b.setAttribute("aria-pressed", n === QCOUNT);
+          b.addEventListener("click", () => {
+            if (n === QCOUNT) return;
+            QCOUNT = n;
+            try {
+              localStorage.setItem("bahayalaten.jumlahSoal", String(n));
+            } catch (e) {}
+            renderQSeg();
+            if (view === "cards") startCards();
+            else if (!drillMode) start();
+            else refreshInfo();
+          });
+          box.appendChild(b);
+        });
+      }
+      function selectedVocab() {
+        return allVocab().filter((v) =>
+          selectedCategories.has(v.category || "Tambahan"),
+        );
+      }
+      let questions = [],
+        index = 0,
+        correct = 0,
+        answered = false,
+        total = QCOUNT,
+        finished = false,
+        view = "quiz";
+      let drillMode = false,
+        sessionMisses = [],
+        firstRender = true;
+      function addTo(map, key, v) {
+        let a = map.get(key);
+        if (!a) {
+          a = [];
+          map.set(key, a);
+        }
+        a.push(v);
+      }
+      function buildQuestions(pool, want, forceRev) {
+        const byJp = new Map(),
+          byId = new Map();
+        pool.forEach((v) => {
+          addTo(byJp, jpKey(v.jp), v);
+          addTo(byId, normId(v.id), v);
+        });
+        const usedSig = new Set(),
+          usedPair = new Set(),
+          out = [];
+        for (const v of shuffle(pool.slice())) {
+          if (out.length >= want) break;
+          const pk = pairKey(v.jp, v.id);
+          if (usedPair.has(pk)) continue;
+          const first = forceRev == null ? Math.random() < 0.5 : forceRev;
+          for (const rev of forceRev == null ? [first, !first] : [first]) {
+            const key = rev ? normId(v.id) : jpKey(v.jp),
+              sig = (rev ? "r|" : "f|") + key;
+            if (usedSig.has(sig)) continue;
+            usedSig.add(sig);
+            const group = rev ? byId.get(key) : byJp.get(key);
+            group.forEach((g) => usedPair.add(pairKey(g.jp, g.id)));
+            const q = {
+              sig,
+              rev,
+              prompt: rev ? v.id : v.jp,
+              answers: uniq(group.map((g) => (rev ? g.jp : g.id))),
+              keys: new Set(),
+            };
+            q.answers.forEach((a) => {
+              if (rev) q.keys.add(jpKey(a));
+              else idVariants(a).forEach((x) => q.keys.add(x));
+            });
+            out.push(q);
+            break;
+          }
+        }
+        return out;
+      }
+      const VIEW_ORDER = ["quiz", "review", "cards", "manage"];
+      let shownPanel = null;
+      function movePill(animate) {
+        const act = document.querySelector(".tab.active"),
+          pill = $("tabPill");
+        if (!act || !pill) return;
+        if (!animate) pill.style.transition = "none";
+        pill.style.width = act.offsetWidth + "px";
+        pill.style.transform = "translateX(" + act.offsetLeft + "px)";
+        if (!animate) {
+          void pill.offsetWidth;
+          pill.style.transition = "";
+        }
+      }
+      function animatePanel(id, dx) {
+        const p = $(id);
+        p.style.setProperty("--dx", dx + "px");
+        p.classList.remove("enter");
+        void p.offsetWidth;
+        p.classList.add("enter");
+        const done = (e) => {
+          if (e.target === p) {
+            p.classList.remove("enter");
+            p.removeEventListener("animationend", done);
+          }
+        };
+        p.addEventListener("animationend", done);
+      }
+      function stagger(box) {
+        Array.from(box.children).forEach((r, i) =>
+          r.style.setProperty("--i", Math.min(i, 12)),
+        );
+      }
+      function rise(box) {
+        box.classList.add("rise");
+        clearTimeout(box._t);
+        box._t = setTimeout(() => box.classList.remove("rise"), 1000);
+      }
+      function showView(v) {
+        const prev = view;
+        view = v;
+        [
+          ["tabQuiz", "quiz"],
+          ["tabReview", "review"],
+          ["tabCards", "cards"],
+          ["tabManage", "manage"],
+        ].forEach(([t, n]) => {
+          $(t).classList.toggle("active", v === n);
+          $(t).setAttribute("aria-pressed", v === n);
+        });
+        $("quiz").classList.toggle("hide", v !== "quiz" || finished);
+        $("result").classList.toggle("hide", v !== "quiz" || !finished);
+        $("review").classList.toggle("hide", v !== "review");
+        $("cards").classList.toggle("hide", v !== "cards");
+        const showCat = v === "quiz" || v === "cards";
+        $("toggleCategory").classList.toggle("hide", !showCat);
+        $("categoryBox").classList.toggle("hide", !showCat);
+        $("manage").classList.toggle("hide", v !== "manage");
+        const id = v === "quiz" ? (finished ? "result" : "quiz") : v;
+        const first = shownPanel === null;
+        if (id !== shownPanel) {
+          const dir =
+            Math.sign(VIEW_ORDER.indexOf(v) - VIEW_ORDER.indexOf(prev)) || 0;
+          shownPanel = id;
+          if (!first) animatePanel(id, dir * 28);
+        }
+        movePill(!first);
+      }
+      function begin(list, isDrill) {
+        drillMode = isDrill;
+        questions = list;
+        sessionMisses = [];
+        total = list.length;
+        index = 0;
+        correct = 0;
+        answered = false;
+        finished = false;
+        refreshInfo();
+        showView("quiz");
+        render();
+        window.scrollTo(0, 0);
+      }
+      function start() {
+        const pool = selectedVocab();
+        if (!pool.length) {
+          toast("Pilih minimal satu kategori untuk mulai.", "bad");
+          return;
+        }
+        begin(buildQuestions(pool, QCOUNT), false);
+      }
+
+      /* ===== Hafalan: kotoba yang salah ditebak ===== */
+      const MISS_KEY = "bahayalaten.kotoba.salah.v1",
+        MASTERED = 2;
+      function loadMisses() {
+        const m = new Map();
+        try {
+          const d = JSON.parse(localStorage.getItem(MISS_KEY) || "[]");
+          if (Array.isArray(d))
+            d.forEach((o) => {
+              if (o && typeof o.sig === "string")
+                m.set(o.sig, {
+                  sig: o.sig,
+                  miss: Number(o.miss) || 1,
+                  streak: Number(o.streak) || 0,
+                });
+            });
+        } catch (e) {}
+        return m;
+      }
+      let misses = loadMisses();
+      function saveMisses() {
+        try {
+          localStorage.setItem(
+            MISS_KEY,
+            JSON.stringify(Array.from(misses.values())),
+          );
+        } catch (e) {}
+      }
+      /* Susun ulang soal dari tanda soalnya (arah + kata) memakai daftar kotoba saat ini */
+      function questionFromSig(sig) {
+        const rev = sig[0] === "r",
+          key = sig.slice(2);
+        const group = allVocab().filter(
+          (v) => (rev ? normId(v.id) : jpKey(v.jp)) === key,
+        );
+        if (!group.length) return null;
+        const q = {
+          sig,
+          rev,
+          prompt: rev ? group[0].id : group[0].jp,
+          answers: uniq(group.map((g) => (rev ? g.jp : g.id))),
+          keys: new Set(),
+        };
+        q.answers.forEach((a) => {
+          if (rev) q.keys.add(jpKey(a));
+          else idVariants(a).forEach((x) => q.keys.add(x));
+        });
+        return q;
+      }
+      function missList() {
+        const out = [];
+        misses.forEach((m) => {
+          const q = questionFromSig(m.sig);
+          if (q) out.push({ m, q });
+        });
+        return out.sort(
+          (a, b) => b.m.miss - a.m.miss || a.m.streak - b.m.streak,
+        );
+      }
+      function record(q, ok) {
+        let m = misses.get(q.sig);
+        if (ok) {
+          if (!m) return "";
+          m.streak++;
+          const done = m.streak >= MASTERED;
+          if (done) misses.delete(q.sig);
+          saveMisses();
+          refreshReview();
+          return done
+            ? "Sudah hafal! Dikeluarkan dari daftar hafalan."
+            : `Benar ${MASTERED - m.streak} kali lagi supaya keluar dari daftar hafalan.`;
+        }
+        if (!m) {
+          m = { sig: q.sig, miss: 0, streak: 0 };
+          misses.set(q.sig, m);
+        }
+        m.miss++;
+        m.streak = 0;
+        sessionMisses.push(q.sig);
+        saveMisses();
+        refreshReview();
+        return "Masuk daftar hafalan.";
+      }
+      function jpText(list) {
+        return list
+          .map((a) => {
+            const r = romajiOf(a);
+            return r ? `${a} (${r})` : a;
+          })
+          .join(" / ");
+      }
+      function missRow(m, q, removable) {
+        const row = el("div", "vitem"),
+          t = el("div", "vtxt");
+        const jp = el("div", "vjp", q.rev ? jpText(q.answers) : q.prompt),
+          id = el("div", "vid", q.rev ? q.prompt : q.answers.join(" / "));
+        if (!q.rev) {
+          const r = romajiOf(q.prompt);
+          if (r) jp.appendChild(el("span", "vid", " " + r));
+        }
+        (q.rev ? jp : id).classList.add("secret");
+        t.appendChild(jp);
+        t.appendChild(id);
+        const meta = el(
+          "div",
+          "vid",
+          q.rev ? "Indonesia → Jepang" : "Jepang → Indonesia",
+        );
+        if (m) meta.appendChild(el("span", "miss", `salah ${m.miss}×`));
+        t.appendChild(meta);
+        row.appendChild(t);
+        if (removable) {
+          const b = el("button", "del", "Hapus");
+          b.type = "button";
+          armConfirm(b, "Hapus", "Yakin?", () => {
+            misses.delete(m.sig);
+            saveMisses();
+            refreshReview();
+          });
+          row.appendChild(b);
+          row.addEventListener("click", (e) => {
+            if (e.target !== b) row.classList.toggle("open");
+          });
+        }
+        return row;
+      }
+      function refreshReview() {
+        const items = missList(),
+          n = items.length,
+          box = $("missList");
+        $("badge").textContent = n;
+        $("badge").classList.toggle("hide", !n);
+        $("reviewTools").classList.toggle("hide", !n);
+        $("drill").textContent = `Latih ${Math.min(n, QCOUNT)} kotoba`;
+        $("reviewNote").textContent = n
+          ? `Hafalkan dari atas: yang paling sering salah ada di urutan pertama. Kotoba keluar dari daftar setelah dijawab benar ${MASTERED} kali berturut-turut.`
+          : "";
+        box.textContent = "";
+        if (!n)
+          box.appendChild(
+            el(
+              "div",
+              "empty",
+              "Belum ada yang perlu dihafal.\nKotoba yang salah ditebak akan muncul di sini.",
+            ),
+          );
+        items.forEach((x) => box.appendChild(missRow(x.m, x.q, true)));
+        stagger(box);
+      }
+      function startDrill() {
+        const list = shuffle(
+          missList()
+            .slice(0, QCOUNT)
+            .map((x) => x.q),
+        );
+        if (!list.length) {
+          toast("Daftar hafalan masih kosong.");
+          return;
+        }
+        begin(list, true);
+      }
+
+      function render() {
+        const q = questions[index];
+        answered = false;
+        $("counter").textContent = `Soal ${index + 1} dari ${total}`;
+        $("scoreLive").textContent = `Benar: ${correct}`;
+        $("bar").style.width = `${(index / total) * 100}%`;
+        $("direction").textContent = q.rev
+          ? "INDONESIA → JEPANG"
+          : "JEPANG → INDONESIA";
+        $("instruction").textContent =
+          (q.rev
+            ? "Apa kotoba bahasa Jepangnya?"
+            : "Apa arti kotoba berikut?") +
+          (q.answers.length > 1
+            ? ` (ada ${q.answers.length} jawaban, cukup tulis satu)`
+            : "");
+        const st = $("promptStage");
+        st.classList.add("noanim");
+        st.classList.remove("answered", "correct", "wrong", "enter");
+        void st.offsetWidth;
+        st.classList.remove("noanim");
+        void st.offsetWidth;
+        st.classList.add("enter");
+        $("answerReveal").textContent = "";
+        $("answerRomaji").textContent = "";
+        $("question").textContent = q.prompt;
+        $("question").className = "word" + (q.rev ? "" : " jp");
+        $("answer").value = "";
+        $("answer").placeholder = q.rev
+          ? "Tulis dalam hiragana, katakana, atau romaji"
+          : "Tulis arti dalam bahasa Indonesia";
+        $("answer").disabled = false;
+        $("check").disabled = false;
+        $("next").disabled = true;
+        $("speak").disabled = q.rev;
+        if (SYNTH) SYNTH.cancel();
+        $("next").textContent =
+          index === total - 1 ? "Lihat hasil" : "Lanjut →";
+        $("feedback").className = "feedback";
+        $("feedback").style.display = "none";
+        if (!firstRender) $("answer").focus({ preventScroll: true });
+        firstRender = false;
+      }
+      function setFeedback(ok, nodes) {
+        const fb = $("feedback");
+        fb.className = "feedback " + (ok ? "good" : "bad");
+        fb.textContent = "";
+        nodes.forEach((n) =>
+          fb.appendChild(
+            typeof n === "string" ? document.createTextNode(n) : n,
+          ),
+        );
+        fb.style.display = "block";
+      }
+      function check() {
+        if (answered) return;
+        const q = questions[index],
+          raw = $("answer").value;
+        const given = q.rev ? jpKey(raw) : normalize(raw);
+        if (!given) {
+          setFeedback(false, ["Isi jawaban dulu, ya."]);
+          return;
+        }
+        const ok = q.keys.has(given);
+        answered = true;
+        if (ok) correct++;
+        const info = record(q, ok);
+        const shown = q.answers
+          .map((a) => {
+            const r = q.rev ? romajiOf(a) : "";
+            return r ? `${a} (${r})` : a;
+          })
+          .join(" / ");
+        $("answerReveal").textContent = shown;
+        $("answerRomaji").textContent = q.rev
+          ? ""
+          : q.answers
+              .map((a) => romajiOf(a))
+              .filter(Boolean)
+              .join(" / ");
+        $("promptStage").classList.add("answered", ok ? "correct" : "wrong");
+        if (ok) {
+          setFeedback(
+            true,
+            ["✓ Benar! Mantap."].concat(
+              info ? [document.createElement("br"), info] : [],
+            ),
+          );
+        } else {
+          $("feedback").className = "feedback";
+          $("feedback").textContent = "";
+          $("feedback").style.display = "none";
+        }
+        $("scoreLive").textContent = `Benar: ${correct}`;
+        $("answer").disabled = true;
+        $("check").disabled = true;
+        $("next").disabled = false;
+        $("speak").disabled = false;
+        $("next").focus({ preventScroll: true });
+      }
+      function next() {
+        if (!answered) return;
+        if (index < total - 1) {
+          index++;
+          render();
+        } else finish();
+      }
+      function finish() {
+        finished = true;
+        showView("quiz");
+        $("finalScore").textContent = `${correct}/${total}`;
+        $("restart").textContent =
+          `Acak ${Math.min(QCOUNT, buildCount())} soal lagi`;
+        const box = $("sessionList");
+        box.textContent = "";
+        sessionMisses.forEach((sig) => {
+          const q = questionFromSig(sig);
+          if (q) box.appendChild(missRow(misses.get(sig), q, false));
+        });
+        $("sessionReview").classList.toggle("hide", !sessionMisses.length);
+        $("drillResult").classList.toggle("hide", !misses.size);
+        window.scrollTo(0, 0);
+        const pct = Math.round((correct / total) * 100);
+        $("summary").textContent =
+          pct >= 90
+            ? "Luar biasa! Kotobamu makin melekat."
+            : pct >= 70
+              ? "Bagus! Ulangi beberapa kotoba yang masih tertukar."
+              : pct >= 50
+                ? "Lumayan. Terus latih ingatan dua arah."
+                : "Jadikan hasil ini peta belajar. Coba lagi dan lihat peningkatannya.";
+      }
+      function buildCount() {
+        return buildQuestions(selectedVocab(), QCOUNT).length;
+      }
+      function refreshInfo() {
+        const n = customVocab.length;
+        $("title").textContent = "Latihan Kotoba";
+        $("subtitle").textContent = `${QCOUNT} soal acak • Jepang ↔ Indonesia`;
+        $("rangeInfo").textContent = drillMode
+          ? "Sumber: daftar hafalan"
+          : `${selectedCategories.size} kategori · ${selectedVocab().length} kotoba tersedia`;
+        $("totalInfo").textContent = `${total} pertanyaan`;
+        $("exitDrill").classList.toggle("hide", !drillMode);
+        if (drillMode) {
+          $("title").textContent = "Latihan Hafalan";
+          $("subtitle").textContent = "Hanya kotoba yang pernah salah ditebak";
+          $("rangeInfo").textContent = "Sumber: daftar hafalan";
+        }
+      }
+
+      /* ===== Manajemen kotoba tambahan ===== */
+      let listLimit = 30,
+        listQuery = "";
+      function refreshStats() {
+        const n = customVocab.length;
+        $("stBuiltin").textContent = vocabulary.length + meishi.length;
+        $("stCustom").textContent = n;
+        $("stTotal").textContent = vocabulary.length + meishi.length + n;
+        $("listTitle").textContent = `Kotoba tambahan (${n})`;
+        $("clearAll").classList.toggle("hide", !n);
+        $("search").classList.toggle("hide", n <= 10);
+        $("storageWarn").classList.toggle("hide", storageOK);
+        refreshInfo();
+      }
+      function matchItem(v, q) {
+        const lq = q.toLowerCase();
+        if (v.id.toLowerCase().indexOf(lq) >= 0) return true;
+        if (toHira(v.jp).indexOf(toHira(lq)) >= 0) return true;
+        const qk = jpKey(q);
+        return qk !== "" && jpKey(v.jp).indexOf(qk) >= 0;
+      }
+      function renderList() {
+        const box = $("list");
+        box.textContent = "";
+        const items = customVocab
+          .slice()
+          .reverse()
+          .filter((v) => !listQuery || matchItem(v, listQuery));
+        if (!customVocab.length) {
+          box.appendChild(
+            el(
+              "div",
+              "empty",
+              "Belum ada kotoba tambahan.\nImpor file CSV atau JSON untuk menambahkannya.",
+            ),
+          );
+        } else if (!items.length) {
+          box.appendChild(el("div", "empty", "Tidak ada kotoba yang cocok."));
+        }
+        items.slice(0, listLimit).forEach((v) => box.appendChild(listRow(v)));
+        stagger(box);
+        const rest = items.length - listLimit;
+        $("more").classList.toggle("hide", rest <= 0);
+        if (rest > 0)
+          $("more").textContent = `Tampilkan lebih banyak (${rest})`;
+      }
+      function armConfirm(btn, idle, ask, action) {
+        let tm = 0;
+        btn.addEventListener("click", () => {
+          if (btn.classList.contains("confirm")) {
+            clearTimeout(tm);
+            action();
+            return;
+          }
+          btn.classList.add("confirm");
+          btn.textContent = ask;
+          tm = setTimeout(() => {
+            btn.classList.remove("confirm");
+            btn.textContent = idle;
+          }, 3000);
+        });
+      }
+      function listRow(v) {
+        const row = el("div", "vitem"),
+          t = el("div", "vtxt");
+        t.appendChild(el("div", "vjp", v.jp));
+        const sub = el("div", "vid", v.id),
+          ro = romajiOf(v.jp);
+        if (ro) sub.appendChild(el("span", null, " · " + ro));
+        t.appendChild(sub);
+        const b = el("button", "del", "Hapus");
+        b.type = "button";
+        b.setAttribute("aria-label", "Hapus " + v.jp);
+        armConfirm(b, "Hapus", "Yakin?", () => removeCustom(v));
+        row.appendChild(t);
+        row.appendChild(b);
+        return row;
+      }
+      function removeCustom(v) {
+        const before = customVocab;
+        customVocab = customVocab.filter((x) => x.k !== v.k);
+        if (!persist()) {
+          customVocab = before;
+          toast("Gagal menghapus: penyimpanan penuh atau diblokir.", "bad");
+          return;
+        }
+        refreshStats();
+        renderList();
+        refreshReview();
+        toast(`Dihapus: ${v.jp} (${v.id})`, "good");
+      }
+      function clearAllCustom() {
+        const before = customVocab;
+        customVocab = [];
+        if (!persist()) {
+          customVocab = before;
+          toast("Gagal menghapus: penyimpanan penuh atau diblokir.", "bad");
+          return;
+        }
+        refreshStats();
+        renderList();
+        refreshReview();
+        showReport(null);
+        toast(
+          `${before.length} kotoba tambahan dihapus. Kotoba bawaan tetap utuh.`,
+          "good",
+        );
+      }
+
+      /* ===== Import CSV / JSON ===== */
+      let pending = null;
+      function showReport(kind, title, lines) {
+        const r = $("report");
+        if (!kind) {
+          r.className = "report hide";
+          r.textContent = "";
+          $("importBtns").classList.add("hide");
+          pending = null;
+          return;
+        }
+        r.className = "report " + kind;
+        r.textContent = "";
+        r.appendChild(el("strong", null, title));
+        if (lines && lines.length) {
+          const ul = el("ul");
+          lines.forEach((l) => ul.appendChild(el("li", null, l)));
+          r.appendChild(ul);
+        }
+      }
+      function decodeBytes(b) {
+        let enc = "utf-8",
+          off = 0;
+        if (b[0] === 0xef && b[1] === 0xbb && b[2] === 0xbf) off = 3;
+        else if (b[0] === 0xff && b[1] === 0xfe) {
+          enc = "utf-16le";
+          off = 2;
+        } else if (b[0] === 0xfe && b[1] === 0xff) {
+          enc = "utf-16be";
+          off = 2;
+        }
+        try {
+          return new TextDecoder(enc, { fatal: true }).decode(b.subarray(off));
+        } catch (e) {
+          throw new Error(
+            "Encoding file tidak dikenali. Simpan file sebagai UTF-8.",
+          );
+        }
+      }
+      function readText(file) {
+        return new Promise((resolve, reject) => {
+          const r = new FileReader();
+          r.onerror = () => reject(new Error("File tidak bisa dibaca."));
+          r.onload = () => {
+            try {
+              resolve(decodeBytes(new Uint8Array(r.result)));
+            } catch (err) {
+              reject(err);
+            }
+          };
+          r.readAsArrayBuffer(file);
+        });
+      }
+      function parseCSV(text) {
+        text = text.replace(/^﻿/, "");
+        const first = text.split(/\r\n|\n|\r/)[0] || "";
+        let delim = ",",
+          best = 1;
+        [",", ";", "\t"].forEach((d) => {
+          const n = first.split(d).length;
+          if (n > best) {
+            best = n;
+            delim = d;
+          }
+        });
+        const rows = [];
+        let row = [],
+          field = "",
+          q = false,
+          line = 1,
+          rowLine = 1;
+        const pushRow = () => {
+          if (row.some((c) => c.trim() !== ""))
+            rows.push({ cells: row, line: rowLine });
+          row = [];
+        };
+        for (let i = 0; i < text.length; i++) {
+          const ch = text[i];
+          if (q) {
+            if (ch === '"') {
+              if (text[i + 1] === '"') {
+                field += '"';
+                i++;
+              } else q = false;
+            } else {
+              field += ch;
+              if (ch === "\n") line++;
+            }
+          } else if (ch === '"' && field === "") {
+            q = true;
+          } else if (ch === delim) {
+            row.push(field);
+            field = "";
+          } else if (ch === "\n" || ch === "\r") {
+            if (ch === "\r" && text[i + 1] === "\n") i++;
+            row.push(field);
+            field = "";
+            pushRow();
+            line++;
+            rowLine = line;
+          } else field += ch;
+        }
+        if (q) throw new Error('Tanda kutip (") pada CSV tidak ditutup.');
+        if (field !== "" || row.length) {
+          row.push(field);
+          pushRow();
+        }
+        if (!rows.length) throw new Error("File CSV kosong.");
+        const head = rows[0].cells.map((c) => c.trim().toLowerCase());
+        const iJp = head.indexOf("jp"),
+          iId = head.indexOf("id");
+        if (iJp < 0 || iId < 0)
+          throw new Error(
+            "Header CSV tidak ditemukan. Baris pertama harus berisi kolom: jp,id",
+          );
+        return rows
+          .slice(1)
+          .map((r) => ({
+            jp: r.cells[iJp],
+            id: r.cells[iId],
+            at: "Baris " + r.line,
+          }));
+      }
+      function parseJSON(text) {
+        let data;
+        try {
+          data = JSON.parse(text.replace(/^﻿/, ""));
+        } catch (e) {
+          throw new Error(
+            "Format JSON tidak valid. Periksa koma, kurung, dan tanda kutip.",
+          );
+        }
+        if (!Array.isArray(data))
+          throw new Error(
+            'JSON harus berupa array, contoh: [{"jp":"たべます","id":"MAKAN"}]',
+          );
+        return data.map((o, i) => ({
+          jp: o && typeof o === "object" ? o.jp : undefined,
+          id: o && typeof o === "object" ? o.id : undefined,
+          at: "Item " + (i + 1),
+        }));
+      }
+      function detectKind(name, text) {
+        const n = String(name).toLowerCase();
+        if (/\.json$/.test(n)) return "json";
+        if (/\.(csv|tsv|txt)$/.test(n)) return "csv";
+        return /^\s*[\[{]/.test(text) ? "json" : "csv";
+      }
+      function validateRows(rows) {
+        const valid = [],
+          dups = [],
+          bad = [];
+        const seen = new Set(allVocab().map((v) => pairKey(v.jp, v.id)));
+        const cut = (s) => (s.length > 20 ? s.slice(0, 20) + "…" : s);
+        for (const r of rows) {
+          if (typeof r.jp !== "string" || typeof r.id !== "string") {
+            bad.push(`${r.at}: kolom jp dan id wajib berupa teks`);
+            continue;
+          }
+          const jp = cleanJp(r.jp),
+            id = cleanId(r.id);
+          if (!jp || !id) {
+            bad.push(`${r.at}: kolom ${!jp ? "jp" : "id"} kosong`);
+            continue;
+          }
+          if (!JP_RE.test(jp)) {
+            bad.push(
+              `${r.at}: "${cut(jp)}" bukan huruf Jepang (kolom jp dan id tertukar?)`,
+            );
+            continue;
+          }
+          if (jp.length > MAX_JP || id.length > MAX_ID) {
+            bad.push(
+              `${r.at}: teks terlalu panjang (maks ${MAX_JP} karakter untuk jp, ${MAX_ID} untuk id)`,
+            );
+            continue;
+          }
+          if (!/[\p{L}\p{N}]/u.test(id)) {
+            bad.push(`${r.at}: kolom id tidak berisi huruf`);
+            continue;
+          }
+          const k = pairKey(jp, id);
+          if (seen.has(k)) {
+            dups.push(r.at);
+            continue;
+          }
+          seen.add(k);
+          valid.push({ jp, id, k });
+        }
+        return { valid, dups, bad };
+      }
+      async function handleFile(file) {
+        showReport(null);
+        try {
+          if (!file.size) throw new Error("File kosong.");
+          if (file.size > MAX_FILE)
+            throw new Error("File terlalu besar (maksimal 2 MB).");
+          const text = await readText(file);
+          const kind = detectKind(file.name, text);
+          const rows = kind === "json" ? parseJSON(text) : parseCSV(text);
+          if (!rows.length) throw new Error("File tidak berisi baris kotoba.");
+          const res = validateRows(rows);
+          const lines = [
+            `File: ${file.name} (${kind.toUpperCase()}, ${rows.length} baris data)`,
+            `Siap diimpor: ${res.valid.length}`,
+          ];
+          if (res.dups.length)
+            lines.push(`Duplikat dilewati: ${res.dups.length}`);
+          if (res.bad.length)
+            lines.push(`Tidak valid dilewati: ${res.bad.length}`);
+          res.bad.slice(0, 5).forEach((b) => lines.push("✗ " + b));
+          if (res.bad.length > 5)
+            lines.push(`…dan ${res.bad.length - 5} masalah lainnya`);
+          if (!res.valid.length) {
+            showReport("bad", "Tidak ada kotoba baru untuk diimpor", lines);
+            toast("Import gagal: tidak ada kotoba baru yang valid.", "bad");
+            return;
+          }
+          const room = MAX_CUSTOM - customVocab.length;
+          if (res.valid.length > room) {
+            showReport("bad", "Melewati batas penyimpanan", [
+              `Maksimal ${MAX_CUSTOM} kotoba tambahan. Sisa ruang: ${room}, file ini berisi ${res.valid.length} kotoba baru.`,
+            ]);
+            toast("Import gagal: melewati batas kotoba tambahan.", "bad");
+            return;
+          }
+          pending = { items: res.valid };
+          showReport(
+            res.bad.length ? "warn" : "good",
+            "Validasi selesai",
+            lines,
+          );
+          $("doImport").textContent = `Impor ${res.valid.length} kotoba`;
+          $("doImport").disabled = false;
+          $("importBtns").classList.remove("hide");
+        } catch (err) {
+          showReport("bad", "Import gagal", [err.message]);
+          toast("Import gagal: " + err.message, "bad");
+        }
+      }
+      function doImport() {
+        if (!pending || !pending.items.length) return;
+        const known = new Set(allVocab().map((v) => pairKey(v.jp, v.id)));
+        const add = pending.items
+          .filter((v) => !known.has(v.k))
+          .slice(0, MAX_CUSTOM - customVocab.length);
+        const before = customVocab;
+        customVocab = customVocab.concat(add);
+        if (!persist()) {
+          customVocab = before;
+          showReport("bad", "Import gagal", [
+            "Penyimpanan browser penuh atau diblokir. Tidak ada data yang diubah.",
+          ]);
+          toast(
+            "Import gagal: penyimpanan browser penuh atau diblokir.",
+            "bad",
+          );
+          return;
+        }
+        pending = null;
+        listLimit = 30;
+        listQuery = "";
+        $("search").value = "";
+        refreshStats();
+        renderList();
+        refreshReview();
+        showReport("good", "Import berhasil", [
+          `${add.length} kotoba ditambahkan`,
+          `Total kotoba tambahan: ${customVocab.length}`,
+          "Soal baru akan memakai kotoba ini.",
+        ]);
+        $("importBtns").classList.add("hide");
+        const go = el("button", "primary", "Mulai latihan baru");
+        go.type = "button";
+        go.addEventListener("click", () => {
+          start();
+          window.scrollTo(0, 0);
+        });
+        $("report").appendChild(go);
+        toast(`Import berhasil: ${add.length} kotoba ditambahkan.`, "good");
+      }
+
+      /* ===== Event ===== */
+      $("check").addEventListener("click", check);
+      $("next").addEventListener("click", next);
+      $("toggleCategory").addEventListener("click", () =>
+        setCategoryCollapsed(!$("categoryBox").classList.contains("collapsed")),
+      );
+      try {
+        setCategoryCollapsed(
+          localStorage.getItem("bahayalaten.kategoriTertutup") !== "0",
+        );
+      } catch (e) {
+        setCategoryCollapsed(false);
+      }
+      $("answer").addEventListener("keydown", (e) => {
+        if (e.isComposing || e.keyCode === 229) return;
+        if (e.key === "Enter") {
+          e.preventDefault();
+          answered ? next() : check();
+        }
+      });
+      $("restart").addEventListener("click", start);
+      $("allCats").addEventListener("click", () => {
+        selectedCategories =
+          selectedCategories.size === CATEGORY_NAMES.length
+            ? new Set()
+            : new Set(CATEGORY_NAMES);
+        renderCategoryOptions();
+        if (view === "cards") startCards();
+        else start();
+      });
+      $("tabQuiz").addEventListener("click", () => {
+        showView("quiz");
+        window.scrollTo(0, 0);
+      });
+      $("tabManage").addEventListener("click", () => {
+        showView("manage");
+        rise($("list"));
+        window.scrollTo(0, 0);
+      });
+      $("file").addEventListener("change", (e) => {
+        const f = e.target.files && e.target.files[0];
+        e.target.value = "";
+        if (f) handleFile(f);
+      });
+      $("doImport").addEventListener("click", doImport);
+      $("cancelImport").addEventListener("click", () => {
+        showReport(null);
+        toast("Import dibatalkan.");
+      });
+      $("search").addEventListener("input", (e) => {
+        listQuery = e.target.value.trim();
+        listLimit = 30;
+        renderList();
+      });
+      $("more").addEventListener("click", () => {
+        listLimit += 30;
+        renderList();
+      });
+      armConfirm(
+        $("clearAll"),
+        "Hapus semua",
+        "Yakin hapus semua?",
+        clearAllCustom,
+      );
+      $("tabReview").addEventListener("click", () => {
+        refreshReview();
+        showView("review");
+        rise($("missList"));
+        window.scrollTo(0, 0);
+      });
+      $("drill").addEventListener("click", startDrill);
+      $("drillResult").addEventListener("click", startDrill);
+      $("exitDrill").addEventListener("click", start);
+      $("mask").addEventListener("click", () => {
+        const on = $("missList").classList.toggle("masked");
+        $("mask").textContent = on
+          ? "Tampilkan jawaban"
+          : "Sembunyikan jawaban";
+        $("mask").setAttribute("aria-pressed", on);
+        if (on) toast("Ketuk satu kotoba untuk mengintip jawabannya.");
+      });
+      armConfirm($("clearMiss"), "Kosongkan", "Yakin kosongkan?", () => {
+        misses.clear();
+        saveMisses();
+        refreshReview();
+      });
+      function applyTheme(t) {
+        document.documentElement.dataset.theme = t;
+        $("themeBtn").textContent = t === "dark" ? "☀" : "☾";
+        document.querySelector("meta[name=theme-color]").content =
+          t === "dark" ? "#101115" : "#f6f4ef";
+      }
+      $("themeBtn").addEventListener("click", () => {
+        const t =
+          document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(t);
+        try {
+          localStorage.setItem("bahayalaten.tema", t);
+        } catch (e) {}
+      });
+      applyTheme(document.documentElement.dataset.theme);
+
+      refreshStats();
+      renderList();
+      refreshReview();
+      renderCategoryOptions();
+      renderQSeg();
+      start();
+
+      /* ===== Suara bahasa Jepang ===== */
+      let jaVoice = null,
+        speakRef = null;
+      function pickVoice() {
+        if (!SYNTH) return;
+        jaVoice = SYNTH.getVoices().find((v) => /^ja/i.test(v.lang)) || null;
+      }
+      if (SYNTH) {
+        pickVoice();
+        SYNTH.onvoiceschanged = pickVoice;
+      }
+      function currentJp() {
+        const q = questions[index];
+        if (!q) return "";
+        return q.rev ? (answered ? q.answers[0] : "") : q.prompt;
+      }
+      let fbAudio = null;
+      function setSpeaking(on) {
+        [$("speak"), $("fcSpeak")].forEach((b) => b.classList.toggle("on", on));
+      }
+      /* Cadangan jika browser/aplikasi tidak punya mesin suara bawaan (butuh internet) */
+      function speakFallback(t) {
+        const fail = () => {
+          setSpeaking(false);
+          toast(
+            "Suara tidak tersedia di sini. Coba buka file ini langsung di Chrome atau Safari.",
+            "bad",
+          );
+        };
+        try {
+          if (fbAudio) fbAudio.pause();
+          const a = new Audio(
+            "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ja&q=" +
+              encodeURIComponent(t),
+          );
+          fbAudio = a;
+          a.onplay = () => setSpeaking(true);
+          a.onended = () => setSpeaking(false);
+          a.onerror = fail;
+          const pr = a.play();
+          if (pr && pr.catch) pr.catch(fail);
+        } catch (e) {
+          fail();
+        }
+      }
+      function speakJp(text) {
+        const t = String(text).normalize("NFKC").trim();
+        if (!t) return;
+        const synth = SYNTH;
+        if (!synth || typeof SpeechSynthesisUtterance === "undefined") {
+          speakFallback(t);
+          return;
+        }
+        try {
+          if (!jaVoice) pickVoice();
+          /* Harus dipanggil langsung dari ketukan (tanpa setTimeout), kalau tidak Safari/iOS menolak */
+          if (synth.speaking || synth.pending) synth.cancel();
+          const u = new SpeechSynthesisUtterance(t);
+          speakRef = u; /* simpan referensi agar tidak dibuang browser */
+          u.lang = "ja-JP";
+          if (jaVoice) u.voice = jaVoice;
+          u.rate = 0.85;
+          u.onstart = () => setSpeaking(true);
+          u.onend = () => setSpeaking(false);
+          u.onerror = (e) => {
+            setSpeaking(false);
+            const er = e && e.error;
+            if (er && er !== "canceled" && er !== "interrupted")
+              speakFallback(t);
+          };
+          if (synth.paused) synth.resume();
+          synth.speak(u);
+          if (synth.getVoices().length && !jaVoice)
+            toast("Suara bahasa Jepang belum terpasang di perangkat ini.");
+        } catch (e) {
+          speakFallback(t);
+        }
+      }
+      $("speak").addEventListener("mousedown", (e) => e.preventDefault());
+      $("speak").addEventListener("click", () => speakJp(currentJp()));
+
+      /* ===== Flashcard ===== */
+      const FC_KEY = "bahayalaten.kartu";
+      const FC_SOURCES = [
+          ["cat", "Kategori"],
+          ["miss", "Hafalan"],
+        ],
+        FC_DIRS = [
+          ["f", "JP → ID"],
+          ["r", "ID → JP"],
+          ["acak", "Acak"],
+        ];
+      const fc = {
+        source: "cat",
+        dir: "acak",
+        queue: [],
+        total: 0,
+        known: 0,
+        seen: false,
+        flipped: false,
+        sig: "",
+        missedCards: [],
+      };
+      try {
+        const s = JSON.parse(localStorage.getItem(FC_KEY) || "{}");
+        if (s.source === "cat" || s.source === "miss") fc.source = s.source;
+        if (["f", "r", "acak"].indexOf(s.dir) >= 0) fc.dir = s.dir;
+      } catch (e) {}
+      function saveFc() {
+        try {
+          localStorage.setItem(
+            FC_KEY,
+            JSON.stringify({ source: fc.source, dir: fc.dir }),
+          );
+        } catch (e) {}
+      }
+      function fcSig() {
+        return [
+          fc.source,
+          fc.dir,
+          QCOUNT,
+          Array.from(selectedCategories).sort().join(","),
+          customVocab.length,
+          fc.source === "miss" ? misses.size : 0,
+        ].join("|");
+      }
+      function buildFcDeck() {
+        if (fc.source === "miss")
+          return shuffle(
+            missList()
+              .slice(0, QCOUNT)
+              .map((x) => x.q),
+          );
+        const pool = selectedVocab();
+        if (!pool.length) return [];
+        return buildQuestions(
+          pool,
+          QCOUNT,
+          fc.dir === "acak" ? null : fc.dir === "r",
+        );
+      }
+      function renderFcSeg(id, opts, cur, disabled, pick) {
+        const box = $(id);
+        box.textContent = "";
+        opts.forEach(([val, label]) => {
+          const b = el("button", "segbtn" + (val === cur ? " active" : ""), label);
+          b.type = "button";
+          b.disabled = !!disabled;
+          b.setAttribute("aria-pressed", val === cur);
+          b.addEventListener("click", () => {
+            if (val !== cur) pick(val);
+          });
+          box.appendChild(b);
+        });
+      }
+      function renderFcSetup() {
+        renderFcSeg("fcSource", FC_SOURCES, fc.source, false, (v) => {
+          fc.source = v;
+          saveFc();
+          startCards();
+        });
+        renderFcSeg("fcDir", FC_DIRS, fc.dir, fc.source === "miss", (v) => {
+          fc.dir = v;
+          saveFc();
+          startCards();
+        });
+        $("fcSetupNote").textContent =
+          fc.source === "miss"
+            ? "Kartu diambil dari daftar Hafalan. Arah mengikuti soal yang dulu salah."
+            : `${selectedCategories.size} kategori dipilih (ubah lewat tombol Kategori di atas) · maks ${QCOUNT} kartu per sesi`;
+      }
+      function startCards(list) {
+        const deck = list || buildFcDeck();
+        deck.forEach((q) => {
+          q.missed = false;
+        });
+        fc.queue = deck.slice();
+        fc.total = deck.length;
+        fc.known = 0;
+        fc.missedCards = [];
+        fc.sig = fcSig();
+        renderFcSetup();
+        renderFc();
+      }
+      function renderFc() {
+        const q = fc.queue[0];
+        $("fcPlay").classList.toggle("hide", !q);
+        $("fcDone").classList.toggle("hide", !!q);
+        $("fcBar").style.width = (fc.total ? (fc.known / fc.total) * 100 : 0) + "%";
+        $("fcCounter").textContent = q ? `Sisa ${fc.queue.length} kartu` : "Selesai";
+        $("fcStat").textContent = `Hafal: ${fc.known}/${fc.total}`;
+        $("fcInfo").textContent = "";
+        if (!q) {
+          renderFcDone();
+          return;
+        }
+        if (SYNTH) SYNTH.cancel();
+        const card = $("fcCard");
+        card.classList.add("noanim");
+        card.classList.remove("flipped");
+        fc.flipped = false;
+        fc.seen = false;
+        card.setAttribute("aria-pressed", "false");
+        $("fcFSide").textContent = q.rev ? "INDONESIA" : "JEPANG";
+        $("fcDirTag").textContent = q.rev
+          ? "INDONESIA → JEPANG"
+          : "JEPANG → INDONESIA";
+        $("fcFWord").textContent = q.prompt;
+        $("fcFWord").className = "fword" + (q.rev ? "" : " jp");
+        $("fcBSide").textContent = q.rev ? "JEPANG" : "ARTI";
+        $("fcBWord").textContent = q.answers.join(" / ");
+        $("fcBWord").className = "fword" + (q.rev ? " jp" : "");
+        $("fcBSub").textContent = q.rev
+          ? q.answers.map((a) => romajiOf(a)).filter(Boolean).join(" / ")
+          : romajiOf(q.prompt);
+        $("fcHint").textContent = "Ketuk kartu untuk melihat jawaban";
+        $("fcNo").disabled = true;
+        $("fcYes").disabled = true;
+        void card.offsetWidth;
+        card.classList.remove("noanim");
+      }
+      function renderFcDone() {
+        const n = fc.missedCards.length;
+        $("fcRetry").classList.toggle("hide", !n);
+        if (!fc.total) {
+          $("fcDoneTitle").textContent = "Belum ada kartu";
+          $("fcScore").textContent = "–";
+          $("fcDoneText").textContent =
+            fc.source === "miss"
+              ? "Daftar hafalan masih kosong. Kotoba yang salah ditebak di Ujian akan muncul di sini."
+              : "Pilih minimal satu kategori lewat tombol Kategori di atas.";
+          $("fcRestart").textContent = "Muat ulang";
+          return;
+        }
+        $("fcDoneTitle").textContent = "Semua kartu selesai!";
+        $("fcScore").textContent = `${fc.total - n}/${fc.total}`;
+        $("fcDoneText").textContent = n
+          ? `${n} kartu sempat belum hafal dan sudah masuk daftar Hafalan.`
+          : "Semua kartu langsung hafal. Mantap!";
+        $("fcRestart").textContent = "Kartu baru";
+      }
+      function flipCard() {
+        if (!fc.queue.length) return;
+        fc.flipped = !fc.flipped;
+        $("fcCard").classList.toggle("flipped", fc.flipped);
+        $("fcCard").setAttribute("aria-pressed", String(fc.flipped));
+        if (!fc.seen) {
+          fc.seen = true;
+          $("fcNo").disabled = false;
+          $("fcYes").disabled = false;
+        }
+        $("fcHint").textContent = fc.flipped
+          ? "Hafal atau belum? (← belum, → hafal)"
+          : "Ketuk kartu untuk melihat jawaban";
+      }
+      function fcAnswer(ok) {
+        if (!fc.seen || !fc.queue.length) return;
+        const q = fc.queue.shift();
+        let info = "";
+        if (ok) {
+          fc.known++;
+          if (!q.missed) info = record(q, true);
+        } else {
+          if (!q.missed) {
+            q.missed = true;
+            fc.missedCards.push(q);
+            record(q, false);
+            info = "Masuk daftar hafalan.";
+          }
+          fc.queue.splice(Math.min(3, fc.queue.length), 0, q);
+        }
+        fc.sig = fcSig();
+        renderFc();
+        if (info && fc.queue.length) $("fcInfo").textContent = info;
+      }
+      $("fcCard").addEventListener("click", flipCard);
+      $("fcCard").addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          flipCard();
+        }
+      });
+      $("fcNo").addEventListener("click", () => fcAnswer(false));
+      $("fcYes").addEventListener("click", () => fcAnswer(true));
+      $("fcSpeak").addEventListener("click", () => {
+        const q = fc.queue[0];
+        if (q) speakJp(q.rev ? q.answers[0] : q.prompt);
+      });
+      $("fcRestart").addEventListener("click", () => startCards());
+      $("fcRetry").addEventListener("click", () =>
+        startCards(shuffle(fc.missedCards.slice())),
+      );
+      $("tabCards").addEventListener("click", () => {
+        showView("cards");
+        if (fc.sig !== fcSig()) startCards();
+        else renderFcSetup();
+        window.scrollTo(0, 0);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (view !== "cards" || e.isComposing || e.ctrlKey || e.metaKey || e.altKey)
+          return;
+        const t = e.target && e.target.tagName;
+        if (t === "INPUT" || t === "TEXTAREA") return;
+        if (e.key === "ArrowLeft") fcAnswer(false);
+        else if (e.key === "ArrowRight") fcAnswer(true);
+        else if ((e.key === " " || e.key === "Enter") && e.target === document.body) {
+          e.preventDefault();
+          flipCard();
+        }
+      });
+
+      /* ===== Cadangan data ===== */
+      function doBackup() {
+        const data = {
+          app: "bahaya-laten",
+          v: 1,
+          exported: new Date().toISOString(),
+          custom: customVocab.map((v) => ({ jp: v.jp, id: v.id })),
+          misses: Array.from(misses.values()),
+        };
+        const blob = new Blob([JSON.stringify(data, null, 1)], {
+          type: "application/json",
+        });
+        const url = URL.createObjectURL(blob),
+          a = document.createElement("a");
+        a.href = url;
+        a.download =
+          "bahaya-laten-cadangan-" +
+          new Date().toISOString().slice(0, 10) +
+          ".json";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 2000);
+        toast(
+          `Cadangan dibuat: ${customVocab.length} kotoba tambahan, ${misses.size} hafalan.`,
+          "good",
+        );
+      }
+      async function doRestore(file) {
+        showReport(null);
+        try {
+          if (!file.size) throw new Error("File kosong.");
+          if (file.size > MAX_FILE)
+            throw new Error("File terlalu besar (maksimal 2 MB).");
+          let d;
+          try {
+            d = JSON.parse(await readText(file));
+          } catch (e) {
+            throw new Error("File bukan cadangan yang valid.");
+          }
+          if (
+            !d ||
+            d.app !== "bahaya-laten" ||
+            (!Array.isArray(d.custom) && !Array.isArray(d.misses))
+          )
+            throw new Error("File ini bukan cadangan Bahaya Laten.");
+          const rows = (Array.isArray(d.custom) ? d.custom : []).map(
+            (o, i) => ({ jp: o && o.jp, id: o && o.id, at: "Item " + (i + 1) }),
+          );
+          const res = validateRows(rows);
+          const addC = res.valid.slice(
+            0,
+            Math.max(0, MAX_CUSTOM - customVocab.length),
+          );
+          let addM = 0;
+          (Array.isArray(d.misses) ? d.misses : []).forEach((o) => {
+            if (
+              !o ||
+              typeof o.sig !== "string" ||
+              !/^[fr]\|.+/.test(o.sig) ||
+              o.sig.length > 200
+            )
+              return;
+            const miss = Math.max(1, Math.min(999, Number(o.miss) || 1)),
+              streak = Math.max(
+                0,
+                Math.min(MASTERED - 1, Number(o.streak) || 0),
+              );
+            const cur = misses.get(o.sig);
+            if (!cur) {
+              misses.set(o.sig, { sig: o.sig, miss, streak });
+              addM++;
+            } else if (miss > cur.miss) cur.miss = miss;
+          });
+          const before = customVocab;
+          customVocab = customVocab.concat(addC);
+          if (!persist()) {
+            customVocab = before;
+            throw new Error("Penyimpanan browser penuh atau diblokir.");
+          }
+          saveMisses();
+          refreshStats();
+          renderList();
+          refreshReview();
+          showReport(
+            "good",
+            "Pemulihan berhasil",
+            [
+              `${addC.length} kotoba tambahan ditambahkan`,
+              `${addM} kotoba masuk daftar hafalan`,
+              res.dups.length ? `${res.dups.length} duplikat dilewati` : null,
+            ].filter(Boolean),
+          );
+          toast("Cadangan dipulihkan.", "good");
+        } catch (err) {
+          showReport("bad", "Pemulihan gagal", [err.message]);
+          toast("Pemulihan gagal: " + err.message, "bad");
+        }
+      }
+      $("backup").addEventListener("click", doBackup);
+      $("restoreFile").addEventListener("change", (e) => {
+        const f = e.target.files && e.target.files[0];
+        e.target.value = "";
+        if (f) doRestore(f);
+      });
+
+      /* ===== Pasang aplikasi (PWA) ===== */
+      let deferredInstall = null;
+      window.addEventListener("beforeinstallprompt", (e) => {
+        e.preventDefault();
+        deferredInstall = e;
+        $("installBox").classList.remove("hide");
+      });
+      window.addEventListener("appinstalled", () => {
+        deferredInstall = null;
+        $("installBox").classList.add("hide");
+        toast("Aplikasi terpasang.", "good");
+      });
+      $("installBtn").addEventListener("click", async () => {
+        if (!deferredInstall) return;
+        deferredInstall.prompt();
+        try {
+          await deferredInstall.userChoice;
+        } catch (e) {}
+        deferredInstall = null;
+        $("installBox").classList.add("hide");
+      });
+      if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol))
+        window.addEventListener("load", () =>
+          navigator.serviceWorker.register("sw.js").catch(() => {}),
+        );
+      window.addEventListener("resize", () => movePill(false));
+      if (document.fonts && document.fonts.ready)
+        document.fonts.ready.then(() => movePill(false));
+      if (corruptNote)
+        toast(
+          "Data tersimpan rusak dan dilewati. Kotoba bawaan tetap aman.",
+          "bad",
+        );
+    </script>
+  </body>
+</html>
